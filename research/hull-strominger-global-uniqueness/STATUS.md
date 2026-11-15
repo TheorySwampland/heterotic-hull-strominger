@@ -60,6 +60,16 @@ An intrinsic gap now also holds for the generally nondiagonal conformal Hessian 
 
 The proof establishes a universal half-density bound \(E_{1/2}\leq(3/2)F_{1/2}\) for the cubic Hessian energy versus the determinant-gradient energy, using the canonical real orthonormal frame. It also controls every fixed determinant power, including the original weight. No eigenvalue or determinant-oscillation bound is needed. This extends beyond the previously excluded elliptic-factor subclass, but not to arbitrary complex Kähler potentials. See [intrinsic connection estimate](work/connection-estimate.md).
 
+For arbitrary complex Kähler \(K\) on a three-torus in the conformal family \(G=(\det K)K\), there is a different sufficient gap:
+
+\[
+\alpha'\|R_G\|_\infty
+\frac{\max\det K}{\min\det K}<c_{\dim}
+\quad\Longrightarrow\quad G\text{ is constant}.
+\]
+
+It follows from an exact curvature-energy reduction and the solution-specific mean-curvature estimate below. This requires no eigenvalue-ratio bound, but retains determinant oscillation. See [curvature energy ratio](work/curvature-ratio.md).
+
 ## Counterexample reduction
 
 On a flat complex three torus, every bundle allowed by the question is the trivial line bundle. One nonflat metric solution at any positive coupling \(a\), with average \(\omega_0\), would yield counterexamples for that same fixed datum at
@@ -99,7 +109,7 @@ The enlargement to all six real coordinates has also finished. Eight rotating fr
 | A positive constant matrix conjugated by diagonal Fourier characters | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
 | Any positive balanced matrix with coordinate-diagonal unitary covariance under a full elliptic translation | Covariance collapses to invariance, hence flatness | [Complex triangular route](work/complex-triangular.md) |
 | Unipotent triangular Gram matrix \(H=LL^*\), real-valued finite Fourier entries in six coordinates, allowing independent constant phases | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
-| The complex triangular Laurent family with a constant entry, constant modulus in \(h\), or polynomial dependence \(g=P(h)\) | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md), [complex triangular route](work/complex-triangular.md) |
+| The complex triangular Laurent family with a constant entry, constant modulus in \(h\), polynomial dependence \(g=P(h)\), or \(\partial_1g=0\) | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md), [complex triangular route](work/complex-triangular.md), [Fourier face](work/triangular-face.md) |
 | Any elliptic-invariant metric on \(K3\times C\) with the pulled-back K3 tangent bundle, allowing mixed coefficients and varying base class initially | Only the reference solution for every positive coupling | [Elliptic K3 reduction](work/elliptic-k3.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
@@ -124,6 +134,8 @@ The complex analysis now also excludes coherent character shifts: a positive adj
 
 A coupled use of balance and anomaly now constrains the generic complex support further. Balance confines the support of \(f\) to differences and signed copies of the joint \(g,h\) support, apart from the third-coordinate plane. For unique joint extremes straddling the origin in a direction supported on the first two complex coordinates, nonzero first covector components force the two projected covectors to be parallel. Otherwise balance generates two extreme \(f\)-modes whose highest anomaly coefficient is incompatible. Tied faces, one-sided supports, and vanishing first components remain. Two exact global pairings also give necessary scalar identities, but explicit balanced examples defeat their proposed sign closures. See [global triangular route](work/triangular-global.md).
 
+The newer face analysis proves a balance-only width bound in the first-coordinate frequency plane and handles arbitrary transverse coefficients on opposite scalar-carrier faces. It makes anomaly unnecessary for the earlier generated-opposite-mode contradiction. Full anomaly also excludes strictly one-sided joint \(g,h\) support when \(f\) straddles zero, and the whole branch \(\partial_1g=0\) reduces to an excluded constant-entry or coherent-gauge family. Adjacent faces with several first-coordinate carriers still require the coupled equations; an explicit example disproves a stronger standalone reciprocity claim. See [Fourier face](work/triangular-face.md).
+
 ## Unresolved route
 
 The affirmative route requires metric compactness for all solutions. The fixed harmonic normalization controls mass but does not itself control eigenvalues or derivatives. A uniformly equivalent, conformally balanced family with the correct projected class and unbounded derivatives is recorded in the estimate note; it fails the anomaly equation and is not a counterexample.
@@ -144,6 +156,17 @@ These metrics remain invariant under an elliptic factor and are excluded as anom
 
 Transgressing instead to the Hull connection replaces the coordinate connection by a tensor controlled by torsion. The exact pair-exchange identity gives an instanton defect bounded by \(C\alpha'|R_C|^2\), but leaves positive Hull-curvature energy in the integrated equation. A balanced Chern-flat local metric has \(R_C=T=D\omega=0\) at one point and nonzero Hull curvature there, so even an anomaly-compatible two-jet does not provide the missing pointwise comparison. Exact Hull instantonicity would be an additional equation and cannot be assumed. See [torsion connection route](work/torsion-connection.md).
 
+For actual flat-reference solutions, the missing derivative can nevertheless be controlled after integration and use of the full equation. Weighted Chern Bochner integration, together with a negative quartic torsion term, gives
+
+\[
+\int f\bigl(|\nabla^CT|^2+|T|^4+|R^-|^2\bigr)
+\leq C\int f\bigl(|R_C|^2+\alpha'^2|R_C|^4\bigr).
+\]
+
+For small \(\varepsilon=\alpha'\|R_C\|_\infty\), both curvature energies are intrinsically comparable to torsion energy divided by \(\alpha'\), with relative errors \(O(\sqrt\varepsilon)\) and \(O(\varepsilon)\). No anisotropy or Hull-curvature supremum enters. This leaves positive energy rather than forcing it to vanish. See [integrated Hull energy](work/hull-energy.md).
+
+A universal lower bound for the Chern mean-curvature fraction is also false. A smooth scalar balanced family with exactly fixed harmonic mean has \(E_S/E_C\to0\), where \(E_S=\int f|\Lambda R_C|^2\) and \(E_C=\int f|R_C|^2\). Its weighted Laplacian energy is \(O(q^2)\), while its weighted Hessian energy tends to \(2\pi^2\). These metrics have an inactive elliptic factor and fail anomaly. Thus the on-shell estimate \(E_S\leq C\varepsilon E_C\) cannot be closed using only positivity, balance, and normalization. The determinant-controlled conformal Kähler gap above remains valid. See [curvature energy ratio](work/curvature-ratio.md).
+
 The negative route requires a genuinely varying torus seed, or an extra branch of the sourced scalar equation on \(K3\times C\). For a nonstandard bundle, the latter reduces to
 
 \[
@@ -155,6 +178,8 @@ i\partial\bar\partial v\wedge\omega_S
 with fixed geometric source \(\psi=\operatorname{Tr}R_S^2-\operatorname{Tr}F_{h_0}^2\). Extra positive solutions with arbitrarily large mean would be needed. Standard admissible-branch estimates cannot be assumed for every smooth positive solution.
 
 For the larger class of all elliptic-invariant metrics on \(K3\times C\) with a pulled-back bundle, anomaly and balance eliminate mixed coefficients and give \(\omega=a\kappa+c_0E_C\), where \(\kappa\) is Ricci-flat and \(\kappa^2=\kappa_0^2\). The full normalization is \(H_{\kappa_0}(a\kappa)=\kappa_0\). The scalar source is then \(\psi_\kappa\); it is fixed only after the base class is fixed. In the standard embedding it vanishes for every such \(\kappa\), proving rigidity of the entire invariant class. For a nonstandard bundle, variation of the Ricci-flat base class is an additional unresolved part of this enlarged reduction. See [elliptic K3 reduction](work/elliptic-k3.md).
+
+Near the reference class, a nontrivial base displacement \(t\to0\) forces \(\min a\leq Ct^2\), polynomial divergence of every \(L^p\) norm with \(p>1\), and concentration of the warp mass on zeros of a limiting primitive harmonic form. A controlled reciprocal limit additionally requires \(t\geq c\sqrt{\alpha'}\). See [base drift](work/base-drift.md). Globally, positive harmonic normalization is equivalent to a convex-hull sign criterion and, when feasible, has an analytic positive weight given by a log-partition minimizer. No nonreference feasible Ricci-flat base is constructed. Harmonic zeros cannot be avoided on K3, and a Fermat-quartic example produces a compact totally real zero surface after hyperkähler rotation. Thus zero-set geometry alone does not exclude the concentration. See [base-class criterion](work/base-class.md).
 
 For this scalar equation, sliding the known large-mean family from below and above gives a stronger necessary condition. Any additional normalized product branch at small coupling has
 
@@ -205,13 +230,15 @@ The tube matching calculation now isolates two obstacles. In the tangentially in
 
 A stronger compact scalar construction now realizes the finite-radius analytic escape. Holomorphic interpolation on a thin Stein tube produces a jointly analytic family \(w_\varepsilon>0\), with \(w_0\) having one quadratic zero, and positive closed coefficient \(I-\tfrac12D^2w_\varepsilon\). The inverse means diverge logarithmically, while the exact sources \(\sigma_\varepsilon\) are uniformly bounded and converge on one common complex neighborhood to a nonzero analytic source \(\sigma_0\) of integral zero. For that fixed limit source, the residual is exponentially small in the mean. Thus even a common analytic radius, uniform analytic source bounds, and positive closed coefficient do not bound mean across sources. Exactness still uses varying \(\sigma_\varepsilon\), and no geometric K3 realization is supplied. See [analytic reciprocal limit](work/analytic-limit.md), strengthening [the earlier smooth construction](work/scalar-global-bound.md).
 
-The negative scalar route still requires exact dependence on one geometric source, or control of the base-class variation in the larger invariant reduction. The analytic approximate family does not supply the missing inverse for the mixed-type operator. The affirmative alternative must use more than source norms, even uniform analytic norms, and positivity of the closed coefficient. Neither direction has been established for the required fixed datum.
+The fixed-source deformation is now convergent locally for every analytic source in the flat two-real-coordinate model. A normalized moving-divisor ansatz removes the apparent poles, and a weighted analytic coefficient inverse gives a contraction. Globally the first correction must solve an explicit double-divergence equation \(\mathcal T_wP=-4\dot\sigma_0\). Its periodic analytic kernel is zero; its periodic analytic adjoint kernel has dimension between one and four. The first adjoint pairing is \(8\pi c_4\) for a fixed center, and \(8\pi c_4-4\pi a\cdot\beta\) for core velocity \(a\), in terms of the adjoint's quartic and cubic core coefficients. No relevant global adjoint mode or periodic range theorem is supplied. Vanishing of these tests would still not prove range membership. See [fixed-source deformation](work/fixed-source-deformation.md).
+
+The negative scalar route still requires a global periodic correction for one source, followed by geometric realization, or control of base-class variation in the larger invariant reduction. Local convergence does not supply the missing global inverse for the mixed-type operator. The affirmative alternative must use more than source norms, even uniform analytic norms, and positivity of the closed coefficient. Neither direction has been established for the required fixed datum.
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
 The completed six-coordinate rotating search closes the previously proposed numerical enlargement without finding a candidate. Further optimization needs a new mechanism or substantially different family. The determinant-divisibility condition and finite Fourier diagonal theorem can screen proposals first. In the surviving complex triangular chain, the coupled support argument must still handle tied-face cancellations and exceptional projected modes. On the scalar side, nonlinear parameter dependence and a finite complex extension radius now produce analytic remote approximations, but not an exact fixed-source branch.
 
-On the affirmative side, the general flat-reference gap costs only the square root of anisotropy, and intrinsic gaps hold for both the diagonal and real Hessian families. The full-harmonic-mean construction rules out the proposed off-shell connection estimate at any fixed weight \(f^p\), \(p\geq1\). Torsion-adapted transgression avoids that particular estimate but exposes a new uncontrolled curvature energy. A solution-specific global estimate remains possible; neither harmonic normalization nor pointwise anomaly algebra has closed it.
+On the affirmative side, the general flat-reference gap costs only the square root of anisotropy; intrinsic gaps hold for the diagonal and real Hessian families, and determinant-controlled gaps hold for arbitrary conformal Kähler metrics. The off-shell connection estimate and the off-shell curvature-ratio estimate both fail even with fixed harmonic mean. Integrated torsion Bochner identities now control the adapted curvature intrinsically on actual solutions, but leave positive total curvature energy. A solution-specific coercive estimate, or a signed curvature-defect bound that avoids those disproved estimates, remains a possible next route.
 
 ## Resume instruction
 

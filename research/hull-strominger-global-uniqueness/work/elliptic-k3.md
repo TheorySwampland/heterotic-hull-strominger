@@ -199,3 +199,5 @@ Taking squares and using \(\kappa^2=\kappa_0^2\) gives \(a^2=1\), hence \(a=1\).
 Thus no nonstandard normalized solution in the entire elliptic-invariant metric class exists for the pulled-back K3 tangent bundle, at any positive coupling. This conclusion includes arbitrary initial mixed coefficients and arbitrary initial base Kähler classes. It does not impose an independent HYM equation on the full tangent connection \(R_\omega\).
 
 For a general pulled-back \(V\), the scalar source in (5) remains. Neither a classification of its positive solutions nor a proof that (6) fixes the base class for all such solutions is supplied here. Metrics depending on the elliptic coordinate also remain outside this reduction.
+
+The subsequent [base-class criterion](base-class.md) characterizes positive harmonic normalization by a finite-dimensional convex condition, while [base drift](base-drift.md) proves quantitative concentration and warp divergence for any nontrivial class sequence approaching the reference. Neither result resolves the full normalized scalar equation.
