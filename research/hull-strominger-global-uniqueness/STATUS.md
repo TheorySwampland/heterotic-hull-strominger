@@ -64,7 +64,40 @@ i\partial\bar\partial v\wedge\omega_S
 
 with fixed geometric source \(\psi=\operatorname{Tr}R_S^2-\operatorname{Tr}F_{h_0}^2\). Extra positive solutions with arbitrarily large mean would be needed. Standard admissible-branch estimates cannot be assumed for every smooth positive solution.
 
-Current follow-up calculations concern the Chern-system principal symbol, the sourced scalar equation outside its usual elliptic cone, and the variational obstruction to a global comparison argument. Any result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace.
+For this scalar equation, sliding the known large-mean family from below and above gives a stronger necessary condition. Any additional normalized product branch at small coupling has
+
+\[
+\min_S f<C\alpha',
+\]
+
+and its scalar principal form changes from positive definite to negative definite, becoming singular somewhere. At an upper contact point, \(f\geq1-O(\alpha')\) while \(i\partial\bar\partial\log f<-f\kappa/(4\alpha')\). Thus both collapse and curvature on the inverse-coupling scale are necessary within this ansatz. See [sourced scalar](work/sourced-scalar.md), which also gives a smooth noncompact radial profile crossing ellipticity and explains why it does not produce the required compact large-mean sequence.
+
+## Ellipticity obstruction
+
+Positivity and the differential equations do not imply ellipticity locally. The full Chern system has an explicit smooth positive local solution
+
+\[
+\omega=E_1+q(E_2+E_3),
+\qquad q=1+\frac{z_2+\bar z_2}{\sqrt{2\alpha'}},
+\qquad E_j=i\,dz_j\wedge d\bar z_j,
+\]
+
+on the open set \(q>0\), with a genuine principal-symbol kernel at the origin. It does not extend by this construction to an allowed compact datum. See [ellipticity](work/ellipticity.md). Any successful automatic ellipticity argument for the research problem must use compactness or its global normalization essentially.
+
+The exact Chern transgression makes the canonical correction derivative an order zero operator,
+
+\[
+DC_g[v]=Q_0\bigl(2i\operatorname{Tr}(g^{-1}vR_g)\bigr),
+\qquad Q_0=B_0i\partial\bar\partial.
+\]
+
+This gives normal-direction invertibility when coupling times curvature is small. However, the dilaton volume has an indefinite Hessian on the harmonic slice, and the natural ambient correction to its first variation is not closed. The simple straight-segment variational route therefore does not yield global uniqueness. See [dilaton variation](work/variational-route.md).
+
+## Next route
+
+The remaining scalar problem is now specifically a compact, collapsing, type-changing branch for one fixed geometric source. Its reciprocal variable \(w=1/v\) and the radial local model give a concrete singular perturbation route. Conversely, a global lower bound \(\min f/\alpha'\to\infty\) or a global exclusion of ellipticity change would settle the product ansatz without a separate derivative estimate.
+
+For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
 ## Resume instruction
 
