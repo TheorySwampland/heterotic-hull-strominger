@@ -51,6 +51,8 @@ A different full-torus criterion now has a logarithmic metric factor. In a fixed
 
 Takhtajan's positive first-derivative Bott–Chern potential \(D\Pi=\operatorname{Tr}R^2\), weighted flag Bochner identities, and direct anomaly pairing prove this. The off-diagonal potential energy is bounded by torsion alone; the diagonal energy retains the oscillations. Under a global comparison \(c_0\omega_0\leq\omega\leq C_0\omega_0\), the factor is at most \(1+3\log(C_0/c_0)\). This is not asserted to dominate the pointwise square-root criterion when overall metric scale varies. The positive representative has a nonzero harmonic shift and is not the fixed Green correction. See [positive potential and logarithmic gap](work/positive-potential.md).
 
+A monotone flag multiplier now localizes that loss to the torsion-weighted height \(1+\sum_r(v_r-\min v_r)\), with precise upper-level and exponential-weight estimates. The oscillation-free estimate remains open. On a Kähler two-torus, its remaining diagonal part is equivalent to a weighted Cauchy–Riemann inequality; the natural fiber entropy cancels the uncontrolled term. See [flag truncation](work/flag-truncation.md). The complete normalized Pogorelov family that disproved the coordinate-connection estimate has bounded \(E_\Pi/E_T\), so it does not refute this new route. A Taub–NUT core has cubic diagonal-energy growth, but its first-derivative gluing cost remains uncontrolled. See [Cholesky calibration](work/cholesky-calibration.md).
+
 For every diagonal conformally balanced torus metric, the stronger intrinsic criterion
 
 \[
@@ -68,6 +70,15 @@ An intrinsic gap now also holds for the generally nondiagonal conformal Hessian 
 \]
 
 The proof establishes a universal half-density bound \(E_{1/2}\leq(3/2)F_{1/2}\) for the cubic Hessian energy versus the determinant-gradient energy, using the canonical real orthonormal frame. It also controls every fixed determinant power, including the original weight. No eigenvalue or determinant-oscillation bound is needed. This extends beyond the previously excluded elliptic-factor subclass, but not to arbitrary complex Kähler potentials. See [intrinsic connection estimate](work/connection-estimate.md).
+
+Every conformally balanced torus metric with constant physical Cholesky diagonal, including the full smooth complex unipotent Gram class, also has an intrinsic gap:
+
+\[
+\alpha'\|R_\omega\|_\infty<\frac1{2\sqrt2}
+\quad\Longrightarrow\quad\omega=\omega_0.
+\]
+
+Its flag logs vanish, the positive potential has energy at most \(8E_T\), and constant determinant allows two anomaly substitutions before absorption. The stated number uses the unitary-component curvature norm in [triangular gap](work/triangular-gap.md). This does not exclude the surviving positive-carrier branch at arbitrary coupling.
 
 For arbitrary complex Kähler \(K\) on a three-torus in the conformal family \(G=(\det K)K\), there is a different sufficient gap:
 
@@ -229,6 +240,10 @@ The normalization-only rigidity question is now resolved negatively on the Ferma
 
 The normalization construction now also realizes the required totally real concentration geometry. Equivariant normal-circle bundles over four small loops give compact analytic Lagrangian tori for the varying base, on the original fixed complex K3. A surface moment and then a logarithmic reciprocal moment are solved exactly while retaining the same reference \(\kappa_t\). The resulting \(\alpha'_\varepsilon\asymp1/\log(1/\varepsilon)\), positive warp, and reciprocal tube satisfy harmonic normalization; a cubic reciprocal correction makes the closed coefficient strictly positive and its generated sources uniformly smooth. Those sources vary and are nonanalytic globally, so geometric anomaly remains unsolved. See [Lagrangian base](work/lagrangian-base.md). A separate fixed-rotation construction gives one common Lagrangian torus and a one-moment symmetry reduction, but its nonreference root is not proved; see [rotated base](work/rotated-base.md).
 
+The global nonanalyticity of that construction is now removed. An explicit additive Cousin splitting and divisor-jet interpolation on a thin Stein complexification produce jointly analytic global reciprocals, preserve the positive closed coefficient, and make the generated sources holomorphic and uniformly bounded on one common neighborhood. Exact fixed-reference normalization survives. The sources still vary; along the normalized class path their convergence is generally \(O(1/\log(1/\varepsilon))\). Local analytic-unit freedom controls the finite-part moment, but attainment of a zero finite part within the admissible family is not proved. See [analytic Lagrangian concentration](work/analytic-lagrangian.md).
+
+For one actual fixed standard-embedding product datum, these analytic families satisfy balance, HYM, determinant normalization, and harmonic normalization exactly, while their anomaly defect is \(\Theta(\alpha')\) in fixed background norms. The warp maximum is of order \(\alpha'/\varepsilon\), its minimum is of order \(\alpha'\), and intrinsic tangent curvature is of order \(1/\alpha'\). The dimensionless intrinsic anomaly defect stays bounded away from zero. Thus small unscaled residual is not evidence of another solution; the known invariant rigidity excludes these metrics as exact solutions. See [geometric defect](work/geometric-defect.md).
+
 For this scalar equation, sliding the known large-mean family from below and above gives a stronger necessary condition. Any additional normalized product branch at small coupling has
 
 \[
@@ -295,6 +310,10 @@ The tangential singularity is a simple positive Fredholm pole, with \((4\sqrt3-6
 The previously open fixed-real-domain linear problem is now solved for analytic periodic tangential sources. A weighted degenerate elliptic Dirichlet problem in the core supplies smooth boundary flux, and a radial hyperbolic evolution crosses the type-change circle. Its inverse has polynomial losses and one frequency exponential independent of derivative order. Combining this inverse with the normalized low-frequency branch gives an exact \(C^\infty\) family through \(\varepsilon=0\) on a fixed real ball, with all normalized formal jets; its high-frequency correction is uniformly flat. It has no common complex normal extension and therefore does not contradict the Fredholm obstruction. Nonlinear integration remains open. See [fixed real tube](work/tangential-real-tube.md).
 
 The inverse now also accepts arbitrary smooth normal and parameter dependence, retaining analyticity only in the tangential variables. A combined normal/tangential frequency cutoff removes the canonical normal-frequency amplification. The resulting map is continuous in smooth seminorms and realizes all forced formal jets. Its low branch has fixed parabolic derivative loss two, and its high branch has fixed normal Sobolev loss two at positive parameter. Uniform finite parabolic loss through zero, control of analytic-width consumption, and an inverse for perturbed principal coefficients are still missing. Ordinary isotropic fixed-loss estimates are impossible because each parameter derivative forces two spatial derivatives. See [general-source inverse](work/tangential-general-source.md).
+
+The nonlinear principal matrix now identifies a specific obstacle to extending that inverse. Controlled perturbations preserve a noncharacteristic full sonic surface, but tangential dependence creates imaginary Hermitian coefficients and an intervening normal elliptic collar. This occurs for \(H=\tau\sin y_2\) inside the reciprocal ansatz. Coordinate changes preserving arbitrary smooth-normal, analytic-tangential functions cannot remove the mismatch. A divergence-free Hessian-cofactor countermodel shows that sonic flattening and cofactor identities alone do not give smooth normal Cauchy propagation. This blocks automatic stability of the current construction, not every possible nonlinear inverse. See [nonlinear inverse boundary](work/nonlinear-inverse-boundary.md).
+
+Variable base class is also constrained by normalization. At the reference base, a positive weighted harmonic Gram matrix removes every infinitesimal class variation. At a nonreference tube, the primitive moment produces a rank-one correction to the scalar linearization. Its finite part generically fixes class drift at order \(\alpha'\); after finite-part tuning, the next logarithmic coefficient fixes drift at core-opening order \(\varepsilon\). It is therefore not a free scalar-cokernel parameter. See [normalized class linearization](work/normalized-class-linearization.md).
 
 The negative scalar route still requires a compact exact branch for one analytic geometric source, possibly allowing base-class variation in the larger invariant reduction. Normalization alone now demonstrably permits that variation, so an affirmative exclusion must use anomaly. The exact nonanalytic model and local analytic convergence do not supply the required branch or the missing global inverse for the mixed-type operator. Source norms, even uniform analytic norms, and positivity of the closed coefficient remain insufficient. Neither direction has been established for the required fixed datum.
 

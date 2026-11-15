@@ -221,6 +221,8 @@ with removable value \(1/12\) at zero. It grows exponentially in \(N\sqrt\vareps
 
 ## Principal perturbation and nonlinear boundary
 
+The later [nonlinear principal analysis](nonlinear-inverse-boundary.md) derives an admissible reciprocal perturbation for which the full sonic surface and the normal-block sonic surface separate. It shows why the current mixed regularity class cannot repair that mismatch by ordinary coordinate flattening. The base inverse below remains valid; its automatic nonlinear extension is not justified.
+
 The normal-smooth source class now survives application of the base inverse; the earlier need for a fixed normal analytic input domain has been removed. Three further issues remain before a nonlinear correction theorem follows.
 
 * The full cutoff inverse has the Fréchet estimate (5), but a uniform finite-loss estimate in a specified parabolic or weighted scale is not proved. The high part still uses order-dependent powers of \(\varepsilon^{-1}\).

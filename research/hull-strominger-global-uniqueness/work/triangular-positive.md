@@ -273,6 +273,8 @@ This is a fixed positive norm for the entire first Maurer polynomial. No higher 
 
 ## Exact remaining gap
 
+The subsequent [intrinsic triangular gap](triangular-gap.md) excludes every unipotent solution with \(\alpha'\|R\|_\infty<1/(2\sqrt2)\), in its specified norm, without an oscillation factor. It does not bound the curvature of a hypothetical survivor in this branch or give an all-coupling exclusion.
+
 When \(M<N-m\), several pairs \((r,r+M)\) can contribute to \(Q_{-M}\). Their reciprocal contributions to \(Q_M\) carry different weights \((r+M)/r\). Therefore the nonzero forcing at \(-M\) does not automatically imply a nonzero resonant coefficient at \(+M\); the maximal-gap proof cannot be repeated without controlling those cancellations.
 
 The remaining problem is confined to strictly positive carrier factors satisfying (12), the nonzero character condition (15), the forced moment ladder (13)–(16), and the positive norm (17). A flag reversal does not bypass it: inverse transpose replaces the balanced matrix by a permutation of \(G^T\), whose divergence is not supplied by the system.

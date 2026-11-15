@@ -164,6 +164,8 @@ This is a full weighted off-diagonal estimate for arbitrary conformally balanced
 
 ## Diagonal energy with oscillation loss
 
+The later [flag truncation argument](flag-truncation.md) localizes the loss below to a torsion-weighted flag height and supplies upper-level estimates. The [calibration note](cholesky-calibration.md) shows that the earlier normalized coordinate-connection counterexample has bounded positive-potential energy ratio, so it does not resolve the remaining oscillation-free question.
+
 Put
 
 \[

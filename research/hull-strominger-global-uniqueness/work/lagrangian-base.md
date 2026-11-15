@@ -6,6 +6,8 @@ This establishes compatibility of the harmonic normalization with the totally re
 
 ## Fixed datum and scalar moment
 
+The subsequent [analytic upgrade](analytic-lagrangian.md) replaces the smooth global extension by analytic reciprocals and sources on one common complexification, preserving the fixed-reference normalization and positive closed coefficient. It still does not impose a prescribed geometric source.
+
 Use the notation and proved symmetry statements of [base pair](base-pair.md). On the Fermat quartic, let
 
 \[
