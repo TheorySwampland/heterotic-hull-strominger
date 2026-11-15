@@ -42,7 +42,14 @@ For every datum with flat \(\omega_0\), including a flat quotient with nontrivia
 
 This requires no derivative bound, metric closeness, or bound on overall metric scale. It follows from a weighted coframe Bochner identity and flat-reference Chern transgression. An additional branch with bounded anisotropy must have intrinsic curvature at least of order \(1/\alpha'\). The needed curvature–anisotropy bound is not derived from the fixed class. See [flat reference gap](work/global-compactness.md).
 
-For general diagonal metrics on a product torus, a separate positive integrated identity gives the explicit sufficient constant \(1/(3\sqrt2)\). The full mixed anomaly components and an obstruction to a matrix-log extension are in [diagonal torus equation](work/torus-diagonal.md).
+For every diagonal conformally balanced torus metric, the stronger intrinsic criterion
+
+\[
+\sqrt6\,\alpha'\|R_\omega\|_{L^\infty(\omega)}<1
+\quad\Longrightarrow\quad\omega=\omega_0
+\]
+
+now removes the anisotropy factor entirely. The pointwise connection estimate \(|A|^2\leq3|\partial\omega|^2\), together with flat transgression, proves it for variable determinant and arbitrary coordinate dependence. Thus every additional diagonal branch must have intrinsic curvature at least \(1/(\sqrt6\alpha')\), regardless of collapse or anisotropy. See [intrinsic gap](work/intrinsic-gap.md). The earlier mixed anomaly equations remain in [diagonal torus equation](work/torus-diagonal.md).
 
 ## Counterexample reduction
 
@@ -65,6 +72,8 @@ The full complex-Hermitian enlargement has now also been tested. Transpose-sensi
 
 A subsequent rotating-projector family enforced positivity globally and probed strong anisotropy: \(H\geq0.01I\), \(G\geq10^{-4}I\), with final sampled reference condition numbers about 188–196. Both full-residual runs selected the coupling's lower bound and retained essentially 100 percent of the linear anomaly error. They produced no cancellation or near-solution. Scale-normalized errors and all parameters are saved in [positive balanced family](work/positive-balanced.md). The preceding fixed-projector finite-profile and nonresonant Jacobi alternatives were excluded analytically before optimization; no runs of those excluded families were made.
 
+The enlargement to all six real coordinates has also finished. Eight rotating frequencies spanning \(\mathbb Z^6\) preserve exact positivity and balance, with separate holomorphic and antiholomorphic derivatives checked at genuinely complex jets. Both runs again selected the coupling's lower bound. Independent 16,384-point Sobol diagnostics retained normalized RMS errors about \(0.165\), essentially 100 percent of the linear term; explicit anisotropic core probes had maximum coefficient defects about \(0.983\) and reference condition numbers 168–170. An exact mean-scale bound excludes overall scale collapse as the explanation. Neither endpoint is a near-solution, and no process remains live. See [six-coordinate search](work/torus-six.md). These sampled failures do not exclude the full rotating family.
+
 ## Excluded family
 
 | Family | Result | Derivation |
@@ -77,11 +86,14 @@ A subsequent rotating-projector family enforced positivity globally and probed s
 | Fixed transverse rank-one projectors with finite trigonometric profiles and pairwise noncolliding highest frequencies | Constant for every positive coupling | [Positive balanced family](work/positive-balanced.md) |
 | Jacobi elliptic ridge profiles with the specified nonresonant direction condition | No solution in the nonconstant positive-weight family | [Meromorphic pole](work/meromorphic-pole.md) |
 | Three-axis cyclic rotating projectors | Only zero oscillatory weights can solve anomaly | [Phase cycle](work/phase-cycle.md) |
+| A positive constant matrix conjugated by diagonal Fourier characters | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
+| Unipotent triangular Gram matrix \(H=LL^*\), real-valued finite Fourier entries in six coordinates, allowing independent constant phases | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
+| The same triangular family with complex finite Fourier entries, at least one entry constant | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
 | Warped \(K3\times C\) metric with the pulled-back K3 tangent bundle | Only the reference solution for every positive coupling | [K3 product](work/k3-product.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
 
-For the last torus family, fiber integration of the physical tangent Chern–Simons form gives
+For the constant-real-part skew family, fiber integration of the physical tangent Chern–Simons form gives
 
 \[
 \Delta\phi+\frac{\alpha'}2
@@ -93,11 +105,17 @@ after normalizing the constant real part. Positivity of the determinant coeffici
 
 The finite-profile exclusion uses a rank-one flag along complex Fourier rays: Chern curvature decays while any nonzero polynomial anomaly term grows on a suitable ray. The Jacobi exclusion instead compares pole orders, with explicit nondegeneracy hypotheses. The cyclic rotating family is excluded by a translation symmetry of the curvature trace that the metric anomaly does not share. These are separate mechanisms with separate hypotheses, not a theorem for every positive balanced matrix.
 
+Finite Fourier matrices also satisfy a necessary condition at complex determinant zeros: the exact physical curvature form is \(\mathcal N/(\det H)^3\), with an explicit Laurent-polynomial numerator. Anomaly requires coefficientwise divisibility by \((\det H)^3\). A positive balanced six-coordinate example has a nonzero cubic pole and is thereby excluded. This is not a universal rotating-family exclusion; constant-determinant Laurent matrices evade the pole condition. See [determinant zero](work/determinant-zero.md).
+
+For the unipotent triangular family, an explicit semipositive form \(\kappa\) gives the exact anomaly equation \(i\partial\bar\partial(\omega-2\alpha'\kappa)=0\). Combining its highest Fourier coefficient with balance excludes every real-valued finite Fourier chain, including leading-frequency collisions. The remaining complex chain must have all three entries nonconstant and obey a constant nonnegative fiber-energy constraint. Neither positivity nor conformal balance of the corrected form follows. See [unipotent Laurent obstruction](work/nilpotent-laurent.md).
+
 ## Unresolved route
 
 The affirmative route requires metric compactness for all solutions. The fixed harmonic normalization controls mass but does not itself control eigenvalues or derivatives. A uniformly equivalent, conformally balanced family with the correct projected class and unbounded derivatives is recorded in the estimate note; it fails the anomaly equation and is not a counterexample.
 
 Two global tests have now been delimited more sharply. The skew-energy identity has both signs on positive balanced fields with the same harmonic target; an off-shell family even satisfies the integrated identity at arbitrarily small couplings while failing local anomaly. See [mixed energy](work/mixed-energy.md). Also, every conformally balanced torus metric satisfies the sharp bound \(\int\sqrt{\det H}\leq\sqrt{\det\int H}\). Equality characterizes a conformally Kähler family and permits unbounded derivatives with both relevant mean matrices fixed. See [balanced determinant](work/balanced-determinant.md). Neither test replaces the missing use of the full anomaly equation.
+
+The intrinsic-gap route reduces to a global weighted connection estimate for general matrices. A local holomorphic shear rules out the pointwise version but does not settle the integrated version. A two-active-real-coordinate Hessian identity gives an exact estimate with weight \(f^{5/4}\); its rigidity application belongs to an already excluded symmetry family. In three active real directions, an exact Fourier calculation produces both signs at fourth order, disproving the same constant-three comparison. The ordinary Kähler cofactor identity controls only fixed derivative contractions and still loses a metric comparison factor. A larger universal intrinsic estimate remains open. See [intrinsic gap](work/intrinsic-gap.md).
 
 The negative route requires a genuinely varying torus seed, or an extra branch of the sourced scalar equation on \(K3\times C\). For a nonstandard bundle, the latter reduces to
 
@@ -160,7 +178,7 @@ The negative route requires a curved-background local expansion for the actual s
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
-For a further numerical torus attempt, a materially new direction is dependence on all six real coordinates with globally positive rotating projectors, rather than another optimization in the completed real-coordinate-only families. Fixed-projector finite-profile ridges must respect the analytic exclusion above. Any enlarged implementation must use separate holomorphic and antiholomorphic derivatives; the identity \(\partial=\bar\partial=\frac12\partial_x\) was specific to the completed searches.
+The completed six-coordinate rotating search closes the previously proposed numerical enlargement without finding a candidate. Further optimization needs a new mechanism or substantially different family. The exact determinant-divisibility condition can screen finite Fourier proposals first. A surviving unimodular triangular seed must have all three entries nonconstant, with at least one not confined to a fixed real line in \(\mathbb C\); the full real-valued family and its constant-phase variants are excluded. The positive correction and fiber-energy constraint offer a concrete polynomial system for that remaining complex case. On the affirmative side, the unrestricted weighted connection estimate is the precise gap after the diagonal intrinsic result, and the three-coordinate sign calculation rules out only its simplest constant, not every possible estimate.
 
 ## Resume instruction
 
