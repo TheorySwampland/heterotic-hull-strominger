@@ -313,6 +313,8 @@ Pullback by the fixed-torus biholomorphism and constant fiber rescaling multiply
 
 ## Consequence for the research route
 
+The subsequent [recurrent-core argument](recurrent-core.md) tests a proposed replacement of Taub–NUT by an end with vanishing radial capacity. It identifies a positive determinant-energy cost for a fixed core with nonzero hyperkähler period and vanishing first Betti number, so such a replacement does not automatically make the unweighted torsion cost disappear.
+
 The sequence has all the integrated curvature features in (1), on a compact torus with the exact fixed harmonic target. Therefore those features alone cannot force flatness or yield an estimate of the form (2). This is a global obstruction, rather than another pointwise curvature jet.
 
 It does not approximate the scalar energy relation required at small dimensionless coupling. An actual solution would satisfy

@@ -413,6 +413,8 @@ These metrics satisfy anomaly only at the chosen point, not on a neighborhood or
 
 ## Remaining signed estimate
 
+The later [positive-potential argument](positive-potential.md) proves the weaker signed bound with a logarithmic flag-oscillation factor and gives a new conditional gap for arbitrary torus metrics. Its universal off-diagonal estimate does not yet control the diagonal potential energy without that factor, so the intrinsic target (1) remains open.
+
 The proposed estimate (1) has neither a proof nor a counterexample in this exploration. The determinant-trace term is controlled, and actual weak-curvature solutions have small torsion derivatives and small departures from Ricci-flat Kähler algebraic curvature. The remaining projective Chern–Weil term still carries the leading positive energy.
 
 The tests in [curvature defect](curvature-defect-test.md) likewise isolate a weighted projective term in a broad nondiagonal product family. The earlier bad connection and mean-curvature-ratio examples do not disprove (1); their signed curvature has stronger cancellations.

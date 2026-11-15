@@ -181,7 +181,7 @@ w=p-\operatorname{Re}F
 
 satisfies \(w=0\), \(dw=0\) on \(L\), and \(Dw=\kappa/2\) throughout the neighborhood. Its real Hessian vanishes on tangent and mixed directions along \(L\). Positivity of its Levi form makes the normal Hessian positive definite. After shrinking the neighborhood, \(w\geq0\) with a quadratic normal zero along \(L\).
 
-Consequently \(v_\varepsilon=(w+\varepsilon)^{-1}\) is again an exact local source-free solution and has the logarithmic mass behavior (9). Extending this construction around a whole compact Lagrangian may have monodromy issues; the statement here is local. Matching a prescribed nonzero bundle source remains an additional problem.
+Consequently \(v_\varepsilon=(w+\varepsilon)^{-1}\) is again an exact local source-free solution and has the logarithmic mass behavior (9). The subsequent [compact tube argument](compact-tube.md) proves that these normalized potentials glue uniquely around an entire compact real-analytic Lagrangian, with no monodromy obstruction, and computes the logarithmic mass coefficient. Matching a prescribed nonzero bundle source remains an additional problem.
 
 ## Quadratic zero of a reciprocal limit
 

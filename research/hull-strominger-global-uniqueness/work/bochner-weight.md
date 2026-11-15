@@ -4,6 +4,8 @@ Date: 2026-11-15. Retaining the positive torsion term in the flat-reference Boch
 
 ## Statement
 
+The subsequent [positive-potential gap](positive-potential.md) gives a different full-torus criterion with logarithmic global flag oscillation. Neither criterion is asserted to dominate the other for every spatially varying metric scale.
+
 Use the datum and notation of [flat reference gap](global-compactness.md). In particular, \(\omega_0\) is flat and
 
 \[

@@ -6,6 +6,8 @@ Applied to [the carrier reduction](triangular-carrier.md), this forces all ampli
 
 ## Precise algebraic statement
 
+The other, positive-\(f\) branch is analyzed further in [positive triangular carrier](triangular-positive.md). Its maximal gap and zero transverse top character are excluded, but its forced moment system has not been reduced to the unforced theorem here.
+
 Let
 
 \[

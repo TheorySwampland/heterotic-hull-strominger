@@ -6,6 +6,8 @@ This is an obstruction to that specified continuation strategy, not a nonexisten
 
 ## Setting and statement
 
+The subsequent [nonlinear fold analysis](nonlinear-matching.md) strengthens this boundary to a quadratic response estimate and rules out heat-regularized continuations with a compact normalized transverse response. It retains the fixed-background scope and does not exclude arbitrary analytic branches.
+
 Use the physically rescaled family from [radial matching](radial-matching.md). Denote its fixed smooth source by \(\sigma_{\rm sm}\), its positive reciprocal by \(w_\varepsilon\), and the squared radius of its outer switch by \(S(\varepsilon)\). On the middle annulus,
 
 \[

@@ -4,6 +4,8 @@ Date: 2026-11-15. The finite radius found in [tangential-linear.md](tangential-l
 
 The new arguments are recorded in [tangential-fredholm-resonance.md](tangential-fredholm-resonance.md) and [tangential-positive-germ.md](tangential-positive-germ.md). They are exploration derivations awaiting separate review. This note states their combined scope and derives the precise factorial growth of the core expansion.
 
+The later [fixed real tube construction](tangential-real-tube.md) extends the smooth realization to one fixed real normal ball, while preserving the complex-domain obstruction below. It is a linear existence result; nonlinear source integration is still open.
+
 ## Equation and category
 
 Put
@@ -33,7 +35,7 @@ The following categories must be kept separate.
 | One separated Fourier mode, holomorphic on a fixed complex normal ball | A genuine forcing resonance occurs at \(\varepsilon=R/k^2\) once that ball contains the required scaled polydisc. |
 | A periodic tangential solution with infinitely many forced modes and a common complex normal ball | There are infinitely many incompatible positive parameters accumulating at zero, without assuming analytic parameter dependence. |
 | Spatial analytic germs on a normal tube that can shrink with \(\varepsilon>0\) | Exact smooth parameter families exist for arbitrary analytic tangential sources; normalized formal core jets can also be realized. |
-| Smooth joint extension through \(\varepsilon=0\) on a fixed real normal neighborhood, with no common complex extension | Not decided by these arguments. |
+| Smooth joint extension through \(\varepsilon=0\) on a fixed real normal neighborhood, with no common complex extension | Constructed subsequently for analytic periodic tangential sources in [the fixed real tube note](tangential-real-tube.md). |
 
 For the fixed-domain Fourier obstruction, the unknown must be periodic in the tangential coordinate, or the analysis must be restricted to the specified separated mode. A local tangential analytic germ does not justify Fourier projection of an arbitrary unknown. A common real neighborhood also does not imply a common complex neighborhood.
 

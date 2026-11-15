@@ -11,6 +11,8 @@ The weights can be chosen real analytic. This resolves the normalization-only qu
 
 ## A common invariant line
 
+The later [Lagrangian tube construction](lagrangian-base.md) replaces the curve-supported limiting measure by compact Lagrangian tori and exact reciprocal weights with logarithmic mass. It retains one fixed reference, and resolves compatibility of harmonic normalization with that concentration geometry, while still leaving anomaly unsolved.
+
 Let
 
 \[
