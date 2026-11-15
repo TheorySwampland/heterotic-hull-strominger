@@ -28,6 +28,22 @@ The key estimate, with \(f=\|\Omega\|_\omega\), is
 
 It proves zero coupling rigidity and controls torsion when tangent curvature is controlled. Its positive curvature term prevents an unconditional absorption argument. See [global estimate](work/global-estimate.md).
 
+## Flat reference gap
+
+For every datum with flat \(\omega_0\), including a flat quotient with nontrivial unitary tangent holonomy, there is a dimensional \(c_3>0\) such that
+
+\[
+\alpha'\sup_X\left(
+\frac{\lambda_{\max}(\omega_0^{-1}\omega)}
+{\lambda_{\min}(\omega_0^{-1}\omega)}
+|R_\omega|_\omega\right)<c_3
+\quad\Longrightarrow\quad (\omega,h)=(\omega_0,h_0).
+\]
+
+This requires no derivative bound, metric closeness, or bound on overall metric scale. It follows from a weighted coframe Bochner identity and flat-reference Chern transgression. An additional branch with bounded anisotropy must have intrinsic curvature at least of order \(1/\alpha'\). The needed curvature–anisotropy bound is not derived from the fixed class. See [flat reference gap](work/global-compactness.md).
+
+For general diagonal metrics on a product torus, a separate positive integrated identity gives the explicit sufficient constant \(1/(3\sqrt2)\). The full mixed anomaly components and an obstruction to a matrix-log extension are in [diagonal torus equation](work/torus-diagonal.md).
+
 ## Counterexample reduction
 
 On a flat complex three torus, every bundle allowed by the question is the trivial line bundle. One nonflat metric solution at any positive coupling \(a\), with average \(\omega_0\), would yield counterexamples for that same fixed datum at
@@ -95,7 +111,19 @@ This gives normal-direction invertibility when coupling times curvature is small
 
 ## Next route
 
-The remaining scalar problem is now specifically a compact, collapsing, type-changing branch for one fixed geometric source. Its reciprocal variable \(w=1/v\) and the radial local model give a concrete singular perturbation route. Conversely, a global lower bound \(\min f/\alpha'\to\infty\) or a global exclusion of ellipticity change would settle the product ansatz without a separate derivative estimate.
+The scalar equation now has the closed-coefficient form
+
+\[
+Dv\wedge\widehat\kappa=\psi,
+\qquad \widehat\kappa=\kappa-2D(1/v),
+\qquad [\widehat\kappa]=[\kappa].
+\]
+
+An extra large-mean branch forces degeneration of this coefficient. The exact local model \(v_\varepsilon=(\varepsilon+x_1^2+x_2^2)^{-1}\) has logarithmically divergent mass near a totally real surface. Under a controlled Morse–Bott reciprocal limit, this real codimension two geometry is necessary; a complex curve is excluded. Simple additive regularization cannot globalize the model. See [reciprocal limit](work/reciprocal-limit.md).
+
+The remaining scalar problem is specifically a compact, collapsing, type-changing branch for one fixed geometric source. That source is real analytic, so an exact source-free open patch cannot simply be inserted. Nevertheless a fixed nonzero radial analytic source admits a local forced tube with the same divergent mass. A compact matching retaining that asymptotic would have a core parameter exponentially small in \(1/\alpha'\). These local models and the precise geometric-source restrictions are in [geometric source](work/geometric-source.md).
+
+The most concrete negative route is now a curved-background local expansion with the actual geometric source, followed by a parameter-dependent exterior matching construction. The affirmative alternative is a global estimate excluding totally real tube concentration, such as \(\min f/\alpha'\to\infty\) or uniform positivity of \(\widehat\kappa\). Neither has been established. Positivity and closedness of the balanced current alone do not exclude this real concentration geometry.
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
