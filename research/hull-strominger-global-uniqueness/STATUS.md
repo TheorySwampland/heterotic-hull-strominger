@@ -55,6 +55,12 @@ On a flat complex three torus, every bundle allowed by the question is the trivi
 
 The construction preserves the exact harmonic normalization. Thus the torus subcase of sufficiently small coupling uniqueness is equivalent to uniqueness at every positive coupling. No nonflat seed is known from this exploration. See [torus covering](work/torus-covering.md).
 
+## Numerical torus search
+
+A search in general nondiagonal real-symmetric balanced Fourier variables found a nonzero low-mode Galerkin root. Increasing the support improved its projected equation but worsened its full residual. A subsequent solve against the full anomaly equation reduced the finer-grid RMS residual to approximately \(8.40\times10^{-3}\), still about 34 percent of the linear-term RMS. A same-space continuation plateaued with only a few parts per million relative improvement.
+
+This is a failed candidate, not a PDE solution or a counterexample. The metric remained positive at the diagnostic grid points; neither small full residual nor continuum positivity certification was achieved. The code, coefficients, and progress history are retained through [compact torus search](work/torus-search.md). The completed numerical branch should not be restarted without a new mechanism or a materially different search space. One untested enlargement is the imaginary skew polarization of a fully Hermitian balanced coefficient matrix; the completed search used only real symmetric coefficients.
+
 ## Excluded family
 
 | Family | Result | Derivation |
@@ -62,6 +68,7 @@ The construction preserves the exact harmonic normalization. Thus the torus subc
 | A product two torus and elliptic curve, metric invariant under the elliptic translations, arbitrary mixed coefficients | Flat for every positive coupling | [Explicit branch](work/explicit-branch.md) |
 | Product of elliptic curves, diagonal metric with constant determinant | Flat for every positive coupling | [Global estimate](work/global-estimate.md) |
 | Separated product conformally Kähler torus metric | Flat for every positive coupling | [Conformally Kähler reduction](work/conformal-kahler.md) |
+| Diagonal balanced torus metric with finite Fourier logarithms \(a_i=\log q_i\), arbitrary finite support | Flat for every positive coupling | [Compact torus search](work/torus-search.md) |
 | Warped \(K3\times C\) metric with the pulled-back K3 tangent bundle | Only the reference solution for every positive coupling | [K3 product](work/k3-product.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
@@ -123,7 +130,11 @@ An extra large-mean branch forces degeneration of this coefficient. The exact lo
 
 The remaining scalar problem is specifically a compact, collapsing, type-changing branch for one fixed geometric source. That source is real analytic, so an exact source-free open patch cannot simply be inserted. Nevertheless a fixed nonzero radial analytic source admits a local forced tube with the same divergent mass. A compact matching retaining that asymptotic would have a core parameter exponentially small in \(1/\alpha'\). These local models and the precise geometric-source restrictions are in [geometric source](work/geometric-source.md).
 
-The most concrete negative route is now a curved-background local expansion with the actual geometric source, followed by a parameter-dependent exterior matching construction. The affirmative alternative is a global estimate excluding totally real tube concentration, such as \(\min f/\alpha'\to\infty\) or uniform positivity of \(\widehat\kappa\). Neither has been established. Positivity and closedness of the balanced current alone do not exclude this real concentration geometry.
+The tube matching calculation now isolates two obstacles. In the tangentially invariant sector, angular mode \(m\geq2\) has exact hypergeometric solutions and infinitely many Dirichlet or fixed-Robin resonance parameters, with ratio tending to \(\exp[-2\pi/\sqrt{3m^2-4}]\). But forced matching at a resonance requires a weighted orthogonality condition. More seriously, the full operator has signature \((2,2)\) outside the core and is non-Fredholm in the usual elliptic Sobolev scale, even away from these resonances. A standard elliptic inverse or finite-dimensional reduction therefore does not provide the missing construction. Regular polynomial responses to finite source jets exist at the leading core level. See [tube matching](work/compact-matching.md).
+
+A compact scalar approximate family also shows that smooth source bounds and semipositivity of \(\widehat\kappa\) cannot alone yield a uniform mean bound across sources. Its sources converge smoothly, its mean diverges logarithmically, and its residual for the limiting fixed smooth source is exponentially small in the mean. The limit source is nonanalytic and not an allowed geometric source; no exact fixed-source branch follows. See [compact approximate concentration](work/scalar-global-bound.md).
+
+The negative route requires a curved-background local expansion for the actual source and an exterior matching theory adapted to this full mixed-type operator. The known core modes provide a concrete matching condition, but the missing full inverse theory is a substantive obstacle. The affirmative alternative is a global estimate using the exact geometric source, beyond smooth source norm bounds and semipositivity. Neither has been established. Positivity and closedness of the balanced current alone do not exclude this real concentration geometry.
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
