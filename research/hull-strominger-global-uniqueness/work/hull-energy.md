@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Compact conformal balance supplies an exact weighted Chern integration identity that controls the previously missing holomorphic torsion derivative. The full anomaly equation then controls the quartic torsion term. For actual solutions with small \(\alpha'\|R_C\|_\infty\), the total Hull and Chern curvature energies are both comparable to the torsion energy divided by \(\alpha'\), without anisotropy or an adapted-curvature supremum bound. Their positive common energy is not forced to vanish. These are exploration derivations awaiting separate review.
 
+The subsequent [signed curvature analysis](signed-curvature.md) strengthens the derivative estimate by weighted Hodge integration: torsion derivatives and the Hull–Chern difference have energy \(O(\varepsilon E_C)\), where \(\varepsilon=\alpha'\|R_C\|_\infty\). It also separates the controlled scalar trace pairing from the remaining projective curvature term. The estimates here remain valid and supply its quartic input.
+
 ## Setting
 
 Use the flat-reference, zero-gauge-curvature setting of [torsion connection](torsion-connection.md):

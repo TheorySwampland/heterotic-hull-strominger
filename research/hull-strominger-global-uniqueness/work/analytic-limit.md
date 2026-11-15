@@ -440,6 +440,8 @@ Equations (28)–(29) make this residual \(O(e^{-4\pi M_\varepsilon})\), in the 
 
 ## Scope
 
+The later [radial matching construction](radial-matching.md) gives an exact compact branch for one fixed smooth nonanalytic source. It does not make the analytic source in this note fixed or geometrically realizable.
+
 The finite-radius analytic reciprocal mechanism is now realized, not merely unexcluded. Its smooth regularization preserves a common analytic source radius, zero total source, bounded positive minimum, and a positive closed coefficient. Consequently those uniform conditions alone cannot yield a mean bound across sources.
 
 Two essential gaps remain for the research proposition. First, the exact source in this global smooth family is \(\sigma_\varepsilon\). The subsequent [fixed-source deformation](fixed-source-deformation.md) converges locally for arbitrary analytic sources, but its global periodic range problem is unresolved. Exponentially small residual for \(\sigma_0\) is not exact solvability, and the singular inverse \(1/w_0\) is not an admissible metric. Second, the source is freely constructed on a flat model. The allowed compact torus bundle has zero source, and no realization of \(\sigma_0\) as the curvature difference of one allowed K3 datum has been supplied. Analyticity and integral compatibility alone do not provide that realization.

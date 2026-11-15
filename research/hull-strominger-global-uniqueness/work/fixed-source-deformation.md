@@ -4,6 +4,8 @@ The fixed-source deformation is locally solvable in the flat two-real-coordinate
 
 The first global correction has an explicit double-divergence operator. It is injective on real-analytic periodic functions, but no theorem places the required forcing in its range. Cartan interpolation supplies holomorphic functions with specified divisor jets; it does not solve this differential range problem. These results are exploration derivations awaiting separate review.
 
+The subsequent [tangential calculation](tangential-linear.md) shows that joint parameter analyticity does not extend automatically to tangentially varying sources: even an entire tangential forcing can make the linearized parameter series diverge. The local theorem below retains its two-normal-variable scope. A separate [radial matching construction](radial-matching.md) gives exact compact families for one smooth nonanalytic source, without solving the analytic periodic range problem here.
+
 ## Model and normalization
 
 Use real coordinates \(x=(x_1,x_2)\), \(s=|x|^2\), and

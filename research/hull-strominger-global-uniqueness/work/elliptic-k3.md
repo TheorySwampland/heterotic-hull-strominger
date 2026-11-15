@@ -4,6 +4,8 @@ Date: 2026-11-15. Every elliptic-translation-invariant solution on a product of 
 
 ## Datum and invariant solution
 
+The later [bundle splitting argument](bundle-splitting.md) proves that every allowed stable bundle on this product is a pullback up to a finite-order unitary flat line factor. That factor has no curvature, so the reduction below applies to every allowed bundle when the unknown metric is elliptic invariant. In particular, the standard-embedding rigidity also allows this flat twist.
+
 Let
 
 \[
