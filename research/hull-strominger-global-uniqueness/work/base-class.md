@@ -4,6 +4,8 @@ Date: 2026-11-15. The base normalization in [elliptic K3 reduction](elliptic-k3.
 
 ## Setup
 
+The later [fixed-reference construction](base-pair.md) gives actual nonreference Ricci-flat bases with positive analytic normalization weights. It resolves normalization-only base-class rigidity negatively, without using the regular-zero criterion below and without solving anomaly.
+
 Fix a K3 surface with its complex structure and a Ricci-flat Kähler form \(\kappa_0\). Let \(\kappa\) be another Ricci-flat Kähler form with the same pointwise volume:
 
 \[
@@ -233,4 +235,4 @@ Thus a nonzero harmonic deformation direction on an allowed Ricci-flat K3 can ha
 
 The sign criterion completely characterizes the harmonic moment problem for a fixed candidate \(\kappa\), and (5) constructs a positive analytic weight whenever the criterion is met. The regular-zero condition (6) is sufficient, but no nonreference Ricci-flat K3 metric satisfying it is exhibited here. Conversely, no theorem supplies a one-sided harmonic separator for every nonreference base class.
 
-The totally real zero-surface example removes a possible geometric obstruction to the local concentration mechanism. It does not construct normalization weights for a drifting family, and it does not satisfy the anomaly equation by this argument. Thus the global question whether (1), together with equal volume and Ricci flatness, forces \(\kappa=\kappa_0\) remains unresolved in this exploration.
+The totally real zero-surface example removes a possible geometric obstruction to the local concentration mechanism. By itself it does not construct normalization weights or solve anomaly. The subsequent [base-pair construction](base-pair.md) answers the global normalization-only question negatively, using additional Fermat symmetry and one fixed reference. Compatibility with the anomaly equation remains unresolved.

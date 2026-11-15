@@ -4,6 +4,8 @@ Date: 2026-11-15. The Fermat quartic reduces the harmonic normalization problem 
 
 ## Symmetric family
 
+The subsequent [base-pair construction](base-pair.md) uses all coordinate sign changes to reduce normalization to one primitive moment and produce actual nonreference pairs with one fixed reference. It also proves full restriction injectivity on the union of four coordinate curves. Thus the single-curve Green calculation below remains open, but is no longer needed to settle normalization-only feasibility.
+
 Use the Fermat K3, order-four automorphism, and fixed genus-three curve from [base class](base-class.md):
 
 \[
@@ -343,4 +345,4 @@ This implication is rigorous, but its premise remains unproved for the actual fa
 
 The symmetry does more than leave the general convex criterion unchanged: it gives an exact seven-moment reduction, a pair of distinct Ricci-flat forms coinciding along a curve, and the restriction-kernel bound (14). It also forces degenerate normal jets, where an exact local Ricci-flat example defeats the simplest separator proof.
 
-The unresolved global calculation is now explicit. One needs either injectivity of the Green-restriction operator (16), a higher-order lifting of its remaining kernel, or a global one-sided separator arising from information not contained in the local symmetry. No actual nonreference normalization pair or unconditional normalization rigidity theorem is obtained in this note. Anomaly is an additional equation even if the harmonic feasibility question is resolved.
+The single-curve Green-restriction calculation (16) remains unresolved in this note. The later [base-pair construction](base-pair.md) bypasses it and produces a fixed-reference family of nonreference positively normalized bases. It also proves injectivity after replacing the one curve by the union of four coordinate curves. Anomaly remains an additional unsolved equation for those normalization examples.

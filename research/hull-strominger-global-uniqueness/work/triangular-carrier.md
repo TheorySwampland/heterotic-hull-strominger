@@ -4,6 +4,8 @@ The support constraints do not yet yield a global character-gauge normal form. T
 
 ## Setting
 
+The subsequent [Laurent moment theorem](triangular-moment.md) closes the interior coefficient recursion in the opposite-side-\(f\) branch below, including its singular Laurent families. It forces coherent characters and excludes that entire branch. The boundary characteristic-slope blocks and the positive-\(f\) transport branch remain unresolved.
+
 Use the triangular Laurent variables and the full Chern system in [the global note](triangular-global.md). For a full frequency \(p\), write
 
 \[

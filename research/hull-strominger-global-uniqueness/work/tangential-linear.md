@@ -4,6 +4,8 @@ Date: 2026-11-15. The local analytic deformation theorem for two real normal coo
 
 The statement is about the linearized normalized family. It does not exclude smooth families for positive parameter, nonanalytic dependence on the parameter, or nonlinear branches without analytic dependence on source amplitude.
 
+The subsequent [resonance analysis](tangential-resonance.md) identifies the finite radius as a simple positive Fredholm pole on fixed complex normal domains. It also constructs exact shrinking-domain solutions with smooth prescribed core jets, keeping the analytic-domain obstruction distinct from the unresolved smooth real-domain problem.
+
 ## Full flat linearization
 
 On flat \(\mathbb C^2\), write

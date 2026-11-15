@@ -4,6 +4,8 @@ Date: 2026-11-15. The proposed signed-defect estimate remains unproved. Its dete
 
 ## Target and notation
 
+The later [gauge control argument](gauge-control.md) extends the derivative and algebraic curvature estimates below to the full coupled system, using a favorable pointwise gauge term. The signed projective gap asked for here remains open even in the flat-reference case.
+
 Work in the flat-reference, zero-gauge-curvature setting. Let
 
 \[
@@ -414,5 +416,7 @@ These metrics satisfy anomaly only at the chosen point, not on a neighborhood or
 The proposed estimate (1) has neither a proof nor a counterexample in this exploration. The determinant-trace term is controlled, and actual weak-curvature solutions have small torsion derivatives and small departures from Ricci-flat Kähler algebraic curvature. The remaining projective Chern–Weil term still carries the leading positive energy.
 
 The tests in [curvature defect](curvature-defect-test.md) likewise isolate a weighted projective term in a broad nondiagonal product family. The earlier bad connection and mean-curvature-ratio examples do not disprove (1); their signed curvature has stronger cancellations.
+
+The subsequent [global curvature barrier](global-curvature.md) rules out closing the estimate through a universal off-shell bound of total curvature by the two Ricci energies, torsion derivatives, and quartic torsion, even with one fixed full harmonic mean. Its signed ratio still tends to zero, so it does not disprove (1). The missing use of the unweighted torsion cost remains essential.
 
 A further argument must use global information beyond the pointwise curvature algebra and beyond the vanishing topological pairing with an arbitrary positive reference form. No tangent-instanton equation has been assumed, and no positive Hull-curvature bulk term has been replaced by zero.

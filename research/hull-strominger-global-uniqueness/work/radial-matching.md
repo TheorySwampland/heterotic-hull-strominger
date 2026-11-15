@@ -4,6 +4,8 @@ There is an exact compact family for one fixed smooth source in the freely force
 
 The source is nonanalytic and is not a source of an allowed bundle on the flat torus or a geometric K3 datum. This is a model construction, not a counterexample to the research proposition. The derivation awaits separate review.
 
+The subsequent [analytic matching analysis](analytic-matching.md) proves that sufficiently collapsed members cannot continue differentiably along the straight source path to any fixed analytic periodic target. This rules out that particular transfer strategy, even with nonradial perturbations, while leaving other analytic constructions open.
+
 ## Fixed scalar equation
 
 On the normal real plane write \(s=x_1^2+x_2^2\), and consider
