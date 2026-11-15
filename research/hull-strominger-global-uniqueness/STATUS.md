@@ -59,7 +59,9 @@ The construction preserves the exact harmonic normalization. Thus the torus subc
 
 A search in general nondiagonal real-symmetric balanced Fourier variables found a nonzero low-mode Galerkin root. Increasing the support improved its projected equation but worsened its full residual. A subsequent solve against the full anomaly equation reduced the finer-grid RMS residual to approximately \(8.40\times10^{-3}\), still about 34 percent of the linear-term RMS. A same-space continuation plateaued with only a few parts per million relative improvement.
 
-This is a failed candidate, not a PDE solution or a counterexample. The metric remained positive at the diagnostic grid points; neither small full residual nor continuum positivity certification was achieved. The code, coefficients, and progress history are retained through [compact torus search](work/torus-search.md). The completed numerical branch should not be restarted without a new mechanism or a materially different search space. One untested enlargement is the imaginary skew polarization of a fully Hermitian balanced coefficient matrix; the completed search used only real symmetric coefficients.
+This is a failed candidate, not a PDE solution or a counterexample. The metric remained positive at the diagnostic grid points; neither small full residual nor continuum positivity certification was achieved. The code, coefficients, and progress history are retained through [compact torus search](work/torus-search.md). The completed numerical branch should not be restarted without a new mechanism or a materially different search space.
+
+The full complex-Hermitian enlargement has now also been tested. Transpose-sensitive Chern and Hodge conventions were checked by direct exterior algebra before running five mixed real/imaginary full-residual trials at coefficient norms \(0.25\) and \(0.6\). Their finer-grid errors remained 36–52 percent of the linear term. Four eliminated the imaginary component numerically; the fifth retained a small remnant with large error. No near-solution or certified counterexample emerged. All runs finished, and their coefficients and checkpoints are preserved in [complex torus search](work/torus-complex.md). Dependence on imaginary coordinates and strongly anisotropic positive metrics remain outside these tested basins.
 
 ## Excluded family
 
@@ -69,9 +71,20 @@ This is a failed candidate, not a PDE solution or a counterexample. The metric r
 | Product of elliptic curves, diagonal metric with constant determinant | Flat for every positive coupling | [Global estimate](work/global-estimate.md) |
 | Separated product conformally Kähler torus metric | Flat for every positive coupling | [Conformally Kähler reduction](work/conformal-kahler.md) |
 | Diagonal balanced torus metric with finite Fourier logarithms \(a_i=\log q_i\), arbitrary finite support | Flat for every positive coupling | [Compact torus search](work/torus-search.md) |
+| Coefficients depending only on real coordinates, with constant positive real part of \(H=\sqrt{\det G}G^{-1}\) and arbitrary imaginary skew part | Constant for every positive coupling | [Skew sector](work/skew-sector.md) |
 | Warped \(K3\times C\) metric with the pulled-back K3 tangent bundle | Only the reference solution for every positive coupling | [K3 product](work/k3-product.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
+
+For the last torus family, fiber integration of the physical tangent Chern–Simons form gives
+
+\[
+\Delta\phi+\frac{\alpha'}2
+\frac{1+|b|^2}{(1-|b|^2)^2}\det D^2\phi=0,
+\qquad b=b_0+\nabla\phi,
+\]
+
+after normalizing the constant real part. Positivity of the determinant coefficient gives the minimum principle. If the real part varies, the necessary scalar equation acquires a mixed commutator term of indefinite sign. The full reduction and an explicit local obstruction to simply extending that argument are in [mixed torus coupling](work/mixed-torus.md).
 
 ## Unresolved route
 
