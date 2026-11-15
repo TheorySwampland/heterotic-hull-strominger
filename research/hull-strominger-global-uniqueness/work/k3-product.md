@@ -174,4 +174,4 @@ i\partial\bar\partial v\wedge\omega_S
 
 Thus a counterexample within this ansatz would require extra positive solutions of this fixed scalar equation with arbitrarily large average. Merely scaling a fixed solution varies the average and coupling together and does not preserve the required normalization. No such additional branch, and no theorem excluding it without an admissibility assumption, has been established in this calculation.
 
-The proof above also applies whenever \(\psi=0\), even if the bundle is not the standard embedding. It does not handle general metrics on \(S\times C\), different base Kähler classes, off-diagonal blocks, or dependence on the elliptic coordinate.
+The proof above also applies whenever \(\psi=0\), even if the bundle is not the standard embedding. The subsequent [elliptic-invariant reduction](elliptic-k3.md) handles arbitrary invariant mixed coefficients and base classes, and proves standard-embedding rigidity in that entire invariant class. For a nonstandard bundle its base class remains an unknown in the larger scalar reduction. Dependence on the elliptic coordinate is outside both calculations.
