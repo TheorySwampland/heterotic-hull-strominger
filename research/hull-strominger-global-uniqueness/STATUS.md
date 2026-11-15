@@ -61,7 +61,9 @@ A search in general nondiagonal real-symmetric balanced Fourier variables found 
 
 This is a failed candidate, not a PDE solution or a counterexample. The metric remained positive at the diagnostic grid points; neither small full residual nor continuum positivity certification was achieved. The code, coefficients, and progress history are retained through [compact torus search](work/torus-search.md). The completed numerical branch should not be restarted without a new mechanism or a materially different search space.
 
-The full complex-Hermitian enlargement has now also been tested. Transpose-sensitive Chern and Hodge conventions were checked by direct exterior algebra before running five mixed real/imaginary full-residual trials at coefficient norms \(0.25\) and \(0.6\). Their finer-grid errors remained 36–52 percent of the linear term. Four eliminated the imaginary component numerically; the fifth retained a small remnant with large error. No near-solution or certified counterexample emerged. All runs finished, and their coefficients and checkpoints are preserved in [complex torus search](work/torus-complex.md). Dependence on imaginary coordinates and strongly anisotropic positive metrics remain outside these tested basins.
+The full complex-Hermitian enlargement has now also been tested. Transpose-sensitive Chern and Hodge conventions were checked by direct exterior algebra before running five mixed real/imaginary full-residual trials at coefficient norms \(0.25\) and \(0.6\). Their finer-grid errors remained 36–52 percent of the linear term. Four eliminated the imaginary component numerically; the fifth retained a small remnant with large error. No near-solution or certified counterexample emerged. All runs finished, and their coefficients and checkpoints are preserved in [complex torus search](work/torus-complex.md). Those five runs were restricted to real-coordinate dependence and modest anisotropy.
+
+A subsequent rotating-projector family enforced positivity globally and probed strong anisotropy: \(H\geq0.01I\), \(G\geq10^{-4}I\), with final sampled reference condition numbers about 188–196. Both full-residual runs selected the coupling's lower bound and retained essentially 100 percent of the linear anomaly error. They produced no cancellation or near-solution. Scale-normalized errors and all parameters are saved in [positive balanced family](work/positive-balanced.md). The preceding fixed-projector finite-profile and nonresonant Jacobi alternatives were excluded analytically before optimization; no runs of those excluded families were made.
 
 ## Excluded family
 
@@ -72,6 +74,9 @@ The full complex-Hermitian enlargement has now also been tested. Transpose-sensi
 | Separated product conformally Kähler torus metric | Flat for every positive coupling | [Conformally Kähler reduction](work/conformal-kahler.md) |
 | Diagonal balanced torus metric with finite Fourier logarithms \(a_i=\log q_i\), arbitrary finite support | Flat for every positive coupling | [Compact torus search](work/torus-search.md) |
 | Coefficients depending only on real coordinates, with constant positive real part of \(H=\sqrt{\det G}G^{-1}\) and arbitrary imaginary skew part | Constant for every positive coupling | [Skew sector](work/skew-sector.md) |
+| Fixed transverse rank-one projectors with finite trigonometric profiles and pairwise noncolliding highest frequencies | Constant for every positive coupling | [Positive balanced family](work/positive-balanced.md) |
+| Jacobi elliptic ridge profiles with the specified nonresonant direction condition | No solution in the nonconstant positive-weight family | [Meromorphic pole](work/meromorphic-pole.md) |
+| Three-axis cyclic rotating projectors | Only zero oscillatory weights can solve anomaly | [Phase cycle](work/phase-cycle.md) |
 | Warped \(K3\times C\) metric with the pulled-back K3 tangent bundle | Only the reference solution for every positive coupling | [K3 product](work/k3-product.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
@@ -86,9 +91,13 @@ For the last torus family, fiber integration of the physical tangent Chern–Sim
 
 after normalizing the constant real part. Positivity of the determinant coefficient gives the minimum principle. If the real part varies, the necessary scalar equation acquires a mixed commutator term of indefinite sign. The full reduction and an explicit local obstruction to simply extending that argument are in [mixed torus coupling](work/mixed-torus.md).
 
+The finite-profile exclusion uses a rank-one flag along complex Fourier rays: Chern curvature decays while any nonzero polynomial anomaly term grows on a suitable ray. The Jacobi exclusion instead compares pole orders, with explicit nondegeneracy hypotheses. The cyclic rotating family is excluded by a translation symmetry of the curvature trace that the metric anomaly does not share. These are separate mechanisms with separate hypotheses, not a theorem for every positive balanced matrix.
+
 ## Unresolved route
 
 The affirmative route requires metric compactness for all solutions. The fixed harmonic normalization controls mass but does not itself control eigenvalues or derivatives. A uniformly equivalent, conformally balanced family with the correct projected class and unbounded derivatives is recorded in the estimate note; it fails the anomaly equation and is not a counterexample.
+
+Two global tests have now been delimited more sharply. The skew-energy identity has both signs on positive balanced fields with the same harmonic target; an off-shell family even satisfies the integrated identity at arbitrarily small couplings while failing local anomaly. See [mixed energy](work/mixed-energy.md). Also, every conformally balanced torus metric satisfies the sharp bound \(\int\sqrt{\det H}\leq\sqrt{\det\int H}\). Equality characterizes a conformally Kähler family and permits unbounded derivatives with both relevant mean matrices fixed. See [balanced determinant](work/balanced-determinant.md). Neither test replaces the missing use of the full anomaly equation.
 
 The negative route requires a genuinely varying torus seed, or an extra branch of the sourced scalar equation on \(K3\times C\). For a nonstandard bundle, the latter reduces to
 
@@ -150,6 +159,8 @@ A compact scalar approximate family also shows that smooth source bounds and sem
 The negative route requires a curved-background local expansion for the actual source and an exterior matching theory adapted to this full mixed-type operator. The known core modes provide a concrete matching condition, but the missing full inverse theory is a substantive obstacle. The affirmative alternative is a global estimate using the exact geometric source, beyond smooth source norm bounds and semipositivity. Neither has been established. Positivity and closedness of the balanced current alone do not exclude this real concentration geometry.
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
+
+For a further numerical torus attempt, a materially new direction is dependence on all six real coordinates with globally positive rotating projectors, rather than another optimization in the completed real-coordinate-only families. Fixed-projector finite-profile ridges must respect the analytic exclusion above. Any enlarged implementation must use separate holomorphic and antiholomorphic derivatives; the identity \(\partial=\bar\partial=\frac12\partial_x\) was specific to the completed searches.
 
 ## Resume instruction
 

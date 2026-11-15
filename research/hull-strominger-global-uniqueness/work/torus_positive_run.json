@@ -1,0 +1,559 @@
+{
+  "arguments": {
+    "delta": 0.01,
+    "phase_bound": 0.1,
+    "weight_bound": 0.5,
+    "grid": 21,
+    "fine_grid": 41,
+    "max_nfev": 40,
+    "initial_alpha": [
+      0.0001,
+      0.01
+    ],
+    "seed": 399,
+    "duty_cycle": 0.4,
+    "plateau_rtol": 1e-05,
+    "output": "research/hull-strominger-global-uniqueness/work/torus_positive_run.json"
+  },
+  "version": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "jax": "0.12.0.1",
+    "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]"
+  },
+  "records": [
+    {
+      "trial": 0,
+      "initial": {
+        "grid": 21,
+        "alpha": 0.0001000000000000001,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          0.24749999999999997,
+          0.24749999999999997,
+          0.24749999999999997,
+          0.24749999999999997,
+          0.24749999999999997,
+          0.24749999999999997
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.01,
+        "maximum_h_condition": 184.50178566873404,
+        "maximum_reference_condition": 176.6616222112592,
+        "minimum_relative_eigenvalue": 0.014273544086576061,
+        "maximum_relative_eigenvalue": 2.521587453038453,
+        "trace_h_error": 1.7763568394002505e-15,
+        "mean_g_error": 9.992007221626409e-16,
+        "reference_g_real": [
+          [
+            0.8621734374999994,
+            0.10843593749999995,
+            0.10843593749999993
+          ],
+          [
+            0.10843593749999995,
+            0.8621734374999994,
+            0.10843593749999993
+          ],
+          [
+            0.10843593749999993,
+            0.1084359374999999,
+            0.8621734374999994
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.11268690713879087,
+        "full_anomaly_max": 0.6042495049632853,
+        "linear_rms": 0.11268270704057694,
+        "quadratic_rms": 0.00022006899797911912,
+        "relative_anomaly_rms": 1.0000372736715708,
+        "hermitian_anomaly_defect": 1.1102569054260746e-16,
+        "curvature_coefficient_max": 32.89891633043056,
+        "reference_trace": 2.5865203124999985,
+        "scale_to_reference_trace_three": 1.1598594395341721,
+        "physical_normalized_alpha": 0.00011598594395341733,
+        "physical_normalized_full_anomaly_rms": 0.13070097295683727
+      },
+      "parameters": [
+        -2.0126731821322392e-15,
+        -5.747498332187334e-16,
+        2.554878425063188e-16,
+        -0.49999999999999994,
+        0.4999999999963459,
+        0.49999999999999994,
+        -0.49999999999999994,
+        -0.49999999999999994,
+        -17.999999999999996
+      ],
+      "seconds": 20.77608137507923,
+      "status": 1,
+      "nfev": 13,
+      "cost": 0.03956139646357153,
+      "optimality": 2.1823626358837938e-15,
+      "message": "`gtol` termination condition is satisfied.",
+      "stop_reason": null,
+      "progress": [
+        {
+          "iteration": 5,
+          "nfev": 6,
+          "cost": 0.03965889826899609,
+          "full_anomaly_rms": 0.09387805123787643,
+          "alpha": 1.5230072108594717e-08
+        },
+        {
+          "iteration": 10,
+          "nfev": 11,
+          "cost": 0.03956146677032829,
+          "full_anomaly_rms": 0.09376266346511788,
+          "alpha": 1.5229979744712682e-08
+        }
+      ],
+      "coarse": {
+        "grid": 21,
+        "alpha": 1.5229979744712682e-08,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          -2.0126731821322392e-15,
+          -5.747498332187334e-16,
+          2.554878425063188e-16
+        ],
+        "weights": [
+          0.14724422866178416,
+          0.4002513111153338,
+          0.40025131111679635,
+          0.14724422866178416,
+          0.14724422866178416,
+          0.24276469178251697
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.01,
+        "maximum_h_condition": 225.81190202725932,
+        "maximum_reference_condition": 196.46229378846843,
+        "minimum_relative_eigenvalue": 0.009862608476057024,
+        "maximum_relative_eigenvalue": 2.0400416559406613,
+        "trace_h_error": 2.220446049250313e-15,
+        "mean_g_error": 2.4424906541753444e-15,
+        "reference_g_real": [
+          [
+            0.7514442773677156,
+            0.06433706598090054,
+            0.0643370659810082
+          ],
+          [
+            0.06433706598090054,
+            0.874224224970769,
+            0.12167377525001957
+          ],
+          [
+            0.0643370659810082,
+            0.12167377525001957,
+            0.874224224971354
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.09376258014980833,
+        "full_anomaly_max": 0.43565743255997474,
+        "linear_rms": 0.09376257940201074,
+        "quadratic_rms": 2.6377957063307457e-08,
+        "relative_anomaly_rms": 1.0000000079754374,
+        "hermitian_anomaly_defect": 8.326785621649077e-17,
+        "curvature_coefficient_max": 28.70758518533744,
+        "reference_trace": 2.4998927273098386,
+        "scale_to_reference_trace_three": 1.2000514931007988,
+        "physical_normalized_alpha": 1.8276759932537378e-08,
+        "physical_normalized_full_anomaly_rms": 0.11251992430576081
+      },
+      "fine": {
+        "grid": 41,
+        "alpha": 1.5229979744712682e-08,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          -2.0126731821322392e-15,
+          -5.747498332187334e-16,
+          2.554878425063188e-16
+        ],
+        "weights": [
+          0.14724422866178416,
+          0.4002513111153338,
+          0.40025131111679635,
+          0.14724422866178416,
+          0.14724422866178416,
+          0.24276469178251697
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.01,
+        "maximum_h_condition": 225.81190202725932,
+        "maximum_reference_condition": 196.46229378846843,
+        "minimum_relative_eigenvalue": 0.009862608476057024,
+        "maximum_relative_eigenvalue": 2.04211940898395,
+        "trace_h_error": 2.6645352591003757e-15,
+        "mean_g_error": 6.439293542825908e-15,
+        "reference_g_real": [
+          [
+            0.7514442773677156,
+            0.06433706598090054,
+            0.0643370659810082
+          ],
+          [
+            0.06433706598090054,
+            0.874224224970769,
+            0.12167377525001957
+          ],
+          [
+            0.0643370659810082,
+            0.12167377525001957,
+            0.874224224971354
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.09376258007548524,
+        "full_anomaly_max": 0.43565743255997474,
+        "linear_rms": 0.09376257940201074,
+        "quadratic_rms": 2.4358446760004354e-08,
+        "relative_anomaly_rms": 1.0000000071827642,
+        "hermitian_anomaly_defect": 8.355534721610418e-17,
+        "curvature_coefficient_max": 39.502708745138435,
+        "reference_trace": 2.4998927273098386,
+        "scale_to_reference_trace_three": 1.2000514931007988,
+        "physical_normalized_alpha": 1.8276759932537378e-08,
+        "physical_normalized_full_anomaly_rms": 0.11251992421656927
+      }
+    },
+    {
+      "trial": 1,
+      "initial": {
+        "grid": 21,
+        "alpha": 0.010000000000000005,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          0.01813110303975607,
+          0.02109826847555775,
+          0.00655823129981864
+        ],
+        "weights": [
+          0.24303061448204596,
+          0.2680806435718274,
+          0.259704336913803,
+          0.22559899548580445,
+          0.24500071001207294,
+          0.24358469953444598
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.010026771981045594,
+        "maximum_h_condition": 185.2257463910473,
+        "maximum_reference_condition": 176.8026652019094,
+        "minimum_relative_eigenvalue": 0.014078619375894335,
+        "maximum_relative_eigenvalue": 2.489137428021361,
+        "trace_h_error": 1.7763568394002505e-15,
+        "mean_g_error": 1.5543122344752192e-15,
+        "reference_g_real": [
+          [
+            0.8540421135804377,
+            0.10125678866083174,
+            0.10528591405417725
+          ],
+          [
+            0.10125678866083174,
+            0.8655347398604898,
+            0.10797379692704795
+          ],
+          [
+            0.10528591405417725,
+            0.10797379692704795,
+            0.8690196486658088
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.11304451863456866,
+        "full_anomaly_max": 1.9129603349920932,
+        "linear_rms": 0.11061433652520035,
+        "quadratic_rms": 0.021311255861494596,
+        "relative_anomaly_rms": 1.0219698656223886,
+        "hermitian_anomaly_defect": 3.1515719743001034e-15,
+        "curvature_coefficient_max": 32.90967319254012,
+        "reference_trace": 2.5885965021067365,
+        "scale_to_reference_trace_three": 1.158929171679882,
+        "physical_normalized_alpha": 0.011589291716798827,
+        "physical_normalized_full_anomaly_rms": 0.13101059034411164
+      },
+      "parameters": [
+        0.09999999999999999,
+        0.09999999999999999,
+        -0.0023015973221140627,
+        -0.49999999999999994,
+        0.49999999999999994,
+        0.49999999999999994,
+        -0.49999999999999994,
+        -0.49999999999999994,
+        -17.999999999999996
+      ],
+      "seconds": 32.42332279100083,
+      "status": 2,
+      "nfev": 22,
+      "cost": 0.039531610140144814,
+      "optimality": 1.2230416222029225e-10,
+      "message": "`ftol` termination condition is satisfied.",
+      "stop_reason": null,
+      "progress": [
+        {
+          "iteration": 5,
+          "nfev": 6,
+          "cost": 0.03957767282619601,
+          "full_anomaly_rms": 0.09378186608199549,
+          "alpha": 1.668119594126683e-08
+        },
+        {
+          "iteration": 10,
+          "nfev": 11,
+          "cost": 0.03953578645258931,
+          "full_anomaly_rms": 0.09373222670350696,
+          "alpha": 1.5229979744712682e-08
+        },
+        {
+          "iteration": 15,
+          "nfev": 16,
+          "cost": 0.039532455073488265,
+          "full_anomaly_rms": 0.0937282775704895,
+          "alpha": 1.5229979744712682e-08
+        },
+        {
+          "iteration": 20,
+          "nfev": 21,
+          "cost": 0.039531610140145224,
+          "full_anomaly_rms": 0.09372727593057213,
+          "alpha": 1.5229979744712682e-08
+        }
+      ],
+      "coarse": {
+        "grid": 21,
+        "alpha": 1.5229979744712682e-08,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          0.09999999999999999,
+          0.09999999999999999,
+          -0.0023015973221140627
+        ],
+        "weights": [
+          0.14724422866163916,
+          0.4002513111164022,
+          0.4002513111164022,
+          0.14724422866163916,
+          0.14724422866163916,
+          0.2427646917822779
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.010496133146313973,
+        "maximum_h_condition": 215.13879215420283,
+        "maximum_reference_condition": 187.1803791763783,
+        "minimum_relative_eigenvalue": 0.01034479627413385,
+        "maximum_relative_eigenvalue": 2.0458464774836083,
+        "trace_h_error": 1.7763568394002505e-15,
+        "mean_g_error": 3.3306690738754696e-15,
+        "reference_g_real": [
+          [
+            0.7514442773675691,
+            0.06433706598088222,
+            0.06433706598088222
+          ],
+          [
+            0.06433706598088224,
+            0.8742242249709684,
+            0.12167377524995865
+          ],
+          [
+            0.06433706598088222,
+            0.12167377524995862,
+            0.8742242249709684
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.09372727593057162,
+        "full_anomaly_max": 0.43450026618905324,
+        "linear_rms": 0.09372727520357105,
+        "quadratic_rms": 2.4813757972435376e-08,
+        "relative_anomaly_rms": 1.000000007756553,
+        "hermitian_anomaly_defect": 8.326672684688674e-17,
+        "curvature_coefficient_max": 29.532853480708912,
+        "reference_trace": 2.499892727309506,
+        "scale_to_reference_trace_three": 1.2000514931009585,
+        "physical_normalized_alpha": 1.827675993253981e-08,
+        "physical_normalized_full_anomaly_rms": 0.112477557424768
+      },
+      "fine": {
+        "grid": 41,
+        "alpha": 1.5229979744712682e-08,
+        "phases": [
+          0.0,
+          0.0,
+          0.0,
+          0.09999999999999999,
+          0.09999999999999999,
+          -0.0023015973221140627
+        ],
+        "weights": [
+          0.14724422866163916,
+          0.4002513111164022,
+          0.4002513111164022,
+          0.14724422866163916,
+          0.14724422866163916,
+          0.2427646917822779
+        ],
+        "analytic_h_lower_bound": 0.01,
+        "analytic_g_lower_bound": 0.0001,
+        "minimum_h_eigenvalue": 0.010429258237596415,
+        "maximum_h_condition": 216.51753317768993,
+        "maximum_reference_condition": 188.37863090861666,
+        "minimum_relative_eigenvalue": 0.01027990107341841,
+        "maximum_relative_eigenvalue": 2.04671877741594,
+        "trace_h_error": 1.7763568394002505e-15,
+        "mean_g_error": 8.881784197001252e-15,
+        "reference_g_real": [
+          [
+            0.7514442773675691,
+            0.06433706598088222,
+            0.06433706598088222
+          ],
+          [
+            0.06433706598088224,
+            0.8742242249709684,
+            0.12167377524995865
+          ],
+          [
+            0.06433706598088222,
+            0.12167377524995862,
+            0.8742242249709684
+          ]
+        ],
+        "reference_g_imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "full_anomaly_rms": 0.0937272758679182,
+        "full_anomaly_max": 0.43450026618905324,
+        "linear_rms": 0.09372727520357105,
+        "quadratic_rms": 2.329982408789789e-08,
+        "relative_anomaly_rms": 1.0000000070880877,
+        "hermitian_anomaly_defect": 8.355534721610418e-17,
+        "curvature_coefficient_max": 37.02509470986601,
+        "reference_trace": 2.499892727309506,
+        "scale_to_reference_trace_three": 1.2000514931009585,
+        "physical_normalized_alpha": 1.827675993253981e-08,
+        "physical_normalized_full_anomaly_rms": 0.11247755734958066
+      }
+    }
+  ],
+  "postprocessing": "Reference-trace normalization is an algebraic rescaling of saved diagnostics; no additional PDE evaluation was run."
+}
