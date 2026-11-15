@@ -1,6 +1,6 @@
 # Intrinsic curvature gap
 
-Date: 2026-11-15. Status: an anisotropy-independent curvature gap is proved for the full diagonal conformally balanced torus ansatz. An auxiliary conformal Hessian calculation identifies a different weight giving an exact integrated connection identity. The corresponding global connection estimate for arbitrary matrix metrics remains unresolved. This note is exploration work awaiting independent review.
+Date: 2026-11-15. Status: an anisotropy-independent curvature gap is proved for the full diagonal conformally balanced torus ansatz. An auxiliary conformal Hessian calculation identifies a different weight giving an exact integrated connection identity. Later work proves a larger bound for the real Hessian class and disproves the unrestricted connection estimate even with a fixed harmonic target; links below record these developments. The general intrinsic curvature gap for actual solutions remains unresolved. This note is exploration work awaiting independent review.
 
 ## Setting
 
@@ -163,14 +163,14 @@ F(z_1,z_2,z_3)=(z_1+c z_2^2,z_2,z_3),\qquad c\ne0,
 
 and pull back the constant Kähler metric. Its determinant is one and its torsion is zero, so it is conformally balanced, but its Chern connection relative to the original constant frame is nonzero at the origin. This is a local obstruction to a pointwise intrinsic inequality only: the map does not descend to a torus, and the example does not disprove an integrated bound.
 
-The unresolved step is therefore genuinely global:
+The proposed global step was:
 
 \[
 \int_Xf|A|_\omega^2dV_\omega
 \stackrel{?}{\leq}C_3\int_Xf|\partial\omega|_\omega^2dV_\omega
 \]
 
-for all conformally balanced torus metrics. Equation (6) isolates exactly the estimate needed for the unrestricted intrinsic curvature gap.
+for all conformally balanced torus metrics. The later [fixed harmonic mean construction](normalized-connection.md) disproves this estimate even with one fixed harmonic normalization. Equation (6) remains valid, but an estimate restricted to actual anomaly solutions, or another mechanism, is needed to close the general intrinsic curvature argument.
 
 ## Auxiliary conformal Hessian identity
 
@@ -378,4 +378,4 @@ The accompanying [exact Fourier calculation](intrinsic-gap-quartic.py) evaluates
 
 In particular, the total scalar curvature of the real Hessian metric, and the difference between the two complex half-density energies, are \(J_s/4\) and have opposite signs for the two choices of \(s\). For \(K=H_{\varepsilon,s}\), \(G=(\det K)K\), the difference between the two sides of (13) is the same \(J_s/4\), up to the fixed spectator-volume normalization. Thus the exact constant-three identity at weight \(f^{5/4}\), and either one-sided comparison with that same constant, fail in three active real directions.
 
-These metrics are not asserted to solve the anomaly equation. This sign obstruction does not disprove a connection inequality with a larger universal constant, at this or another weight. The unrestricted integrated nonlinear Korn estimate remains open in this exploration.
+These metrics are not asserted to solve the anomaly equation. This sign calculation by itself does not disprove a connection inequality with a larger constant. The subsequent [real Hessian estimate](connection-estimate.md) proves such a bound with constant \(13/4\) at weight \(f^{5/4}\), while the [normalized complex construction](normalized-connection.md) disproves an unrestricted estimate for every fixed weight \(f^p\), \(p\geq1\). Neither conclusion settles the anomaly equation outside the stated ansatz.

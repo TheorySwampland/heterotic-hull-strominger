@@ -30,17 +30,17 @@ It proves zero coupling rigidity and controls torsion when tangent curvature is 
 
 ## Flat reference gap
 
-For every datum with flat \(\omega_0\), including a flat quotient with nontrivial unitary tangent holonomy, there is a dimensional \(c_3>0\) such that
+For every datum with flat \(\omega_0\), including a flat quotient with nontrivial unitary tangent holonomy, the improved sufficient criterion is
 
 \[
 \alpha'\sup_X\left(
-\frac{\lambda_{\max}(\omega_0^{-1}\omega)}
-{\lambda_{\min}(\omega_0^{-1}\omega)}
-|R_\omega|_\omega\right)<c_3
+\sqrt{\frac{\lambda_{\max}(\omega_0^{-1}\omega)}
+{\lambda_{\min}(\omega_0^{-1}\omega)}}
+|R_\omega|_\omega\right)<\frac1{6\sqrt3}
 \quad\Longrightarrow\quad (\omega,h)=(\omega_0,h_0).
 \]
 
-This requires no derivative bound, metric closeness, or bound on overall metric scale. It follows from a weighted coframe Bochner identity and flat-reference Chern transgression. An additional branch with bounded anisotropy must have intrinsic curvature at least of order \(1/\alpha'\). The needed curvature–anisotropy bound is not derived from the fixed class. See [flat reference gap](work/global-compactness.md).
+This requires no derivative bound, metric closeness, or bound on overall metric scale. Retaining the positive torsion term in the weighted coframe Bochner identity reduces the previous full anisotropy factor to its square root. An exact positive local balanced example shows that square-root dependence cannot be removed from this particular pointwise transgression bound; it is not an anomaly solution or a counterexample to a global estimate. An additional branch with bounded anisotropy must still have intrinsic curvature of order \(1/\alpha'\). The fixed class supplies no such curvature bound. See [square-root anisotropy gap](work/bochner-weight.md), building on [flat reference gap](work/global-compactness.md).
 
 For every diagonal conformally balanced torus metric, the stronger intrinsic criterion
 
@@ -50,6 +50,15 @@ For every diagonal conformally balanced torus metric, the stronger intrinsic cri
 \]
 
 now removes the anisotropy factor entirely. The pointwise connection estimate \(|A|^2\leq3|\partial\omega|^2\), together with flat transgression, proves it for variable determinant and arbitrary coordinate dependence. Thus every additional diagonal branch must have intrinsic curvature at least \(1/(\sqrt6\alpha')\), regardless of collapse or anisotropy. See [intrinsic gap](work/intrinsic-gap.md). The earlier mixed anomaly equations remain in [diagonal torus equation](work/torus-diagonal.md).
+
+An intrinsic gap now also holds for the generally nondiagonal conformal Hessian family \(K=B+D_x^2\phi>0\), \(G=(\det K)K\), with all three real coordinates active:
+
+\[
+\sqrt{13/2}\,\alpha'\|R_G\|_{L^\infty(G)}<1
+\quad\Longrightarrow\quad G\text{ is constant}.
+\]
+
+The proof establishes a universal half-density bound \(E_{1/2}\leq(3/2)F_{1/2}\) for the cubic Hessian energy versus the determinant-gradient energy, using the canonical real orthonormal frame. It also controls every fixed determinant power, including the original weight. No eigenvalue or determinant-oscillation bound is needed. This extends beyond the previously excluded elliptic-factor subclass, but not to arbitrary complex Kähler potentials. See [intrinsic connection estimate](work/connection-estimate.md).
 
 ## Counterexample reduction
 
@@ -87,8 +96,9 @@ The enlargement to all six real coordinates has also finished. Eight rotating fr
 | Jacobi elliptic ridge profiles with the specified nonresonant direction condition | No solution in the nonconstant positive-weight family | [Meromorphic pole](work/meromorphic-pole.md) |
 | Three-axis cyclic rotating projectors | Only zero oscillatory weights can solve anomaly | [Phase cycle](work/phase-cycle.md) |
 | A positive constant matrix conjugated by diagonal Fourier characters | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
+| Any positive balanced matrix with coordinate-diagonal unitary covariance under a full elliptic translation | Covariance collapses to invariance, hence flatness | [Complex triangular route](work/complex-triangular.md) |
 | Unipotent triangular Gram matrix \(H=LL^*\), real-valued finite Fourier entries in six coordinates, allowing independent constant phases | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
-| The same triangular family with complex finite Fourier entries, at least one entry constant | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md) |
+| The complex triangular Laurent family with a constant entry, constant modulus in \(h\), or polynomial dependence \(g=P(h)\) | Flat for every positive coupling | [Unipotent Laurent obstruction](work/nilpotent-laurent.md), [complex triangular route](work/complex-triangular.md) |
 | Warped \(K3\times C\) metric with the pulled-back K3 tangent bundle | Only the reference solution for every positive coupling | [K3 product](work/k3-product.md) |
 
 The scalar rigidity proof works by a local minimum principle and does not assume global ellipticity. These are restrictions on ansatz families, not uniqueness theorems for every metric on the respective manifolds.
@@ -109,13 +119,25 @@ Finite Fourier matrices also satisfy a necessary condition at complex determinan
 
 For the unipotent triangular family, an explicit semipositive form \(\kappa\) gives the exact anomaly equation \(i\partial\bar\partial(\omega-2\alpha'\kappa)=0\). Combining its highest Fourier coefficient with balance excludes every real-valued finite Fourier chain, including leading-frequency collisions. The remaining complex chain must have all three entries nonconstant and obey a constant nonnegative fiber-energy constraint. Neither positivity nor conformal balance of the corrected form follows. See [unipotent Laurent obstruction](work/nilpotent-laurent.md).
 
+The complex analysis now also excludes coherent character shifts: a positive adjugate pairing turns elliptic diagonal-gauge covariance into actual translation invariance. This rejects an explicitly constructed positive balanced complex family depending on all three coordinate factors. A one-character \(h\) admits a complete smooth balance classification with an elliptic symmetry; polynomial dependence \(g=P(h)\) also collapses. The generic asymmetric leading coefficient can still cancel at positive coupling, and a concrete off-equation example demonstrates why the real-valued sign proof does not extend unchanged. See [complex triangular route](work/complex-triangular.md).
+
 ## Unresolved route
 
 The affirmative route requires metric compactness for all solutions. The fixed harmonic normalization controls mass but does not itself control eigenvalues or derivatives. A uniformly equivalent, conformally balanced family with the correct projected class and unbounded derivatives is recorded in the estimate note; it fails the anomaly equation and is not a counterexample.
 
 Two global tests have now been delimited more sharply. The skew-energy identity has both signs on positive balanced fields with the same harmonic target; an off-shell family even satisfies the integrated identity at arbitrarily small couplings while failing local anomaly. See [mixed energy](work/mixed-energy.md). Also, every conformally balanced torus metric satisfies the sharp bound \(\int\sqrt{\det H}\leq\sqrt{\det\int H}\). Equality characterizes a conformally Kähler family and permits unbounded derivatives with both relevant mean matrices fixed. See [balanced determinant](work/balanced-determinant.md). Neither test replaces the missing use of the full anomaly equation.
 
-The intrinsic-gap route reduces to a global weighted connection estimate for general matrices. A local holomorphic shear rules out the pointwise version but does not settle the integrated version. A two-active-real-coordinate Hessian identity gives an exact estimate with weight \(f^{5/4}\); its rigidity application belongs to an already excluded symmetry family. In three active real directions, an exact Fourier calculation produces both signs at fourth order, disproving the same constant-three comparison. The ordinary Kähler cofactor identity controls only fixed derivative contractions and still loses a metric comparison factor. A larger universal intrinsic estimate remains open. See [intrinsic gap](work/intrinsic-gap.md).
+The proposed unrestricted weighted connection estimate is now disproved. A smooth complex Kähler sequence in one fixed class has connection energy at least \(c\delta^{-1/3}\), while its determinant-gradient energy grows at most logarithmically. Uniform positive determinant extends the failure to every fixed conformal weight \(f^p\), \(p\geq1\). The construction uses a periodic regularization of a locally flat singular complex Monge–Ampère metric; the complete transition estimates are in [complex connection counterexample](work/complex-connection.md). It does not contradict the real Hessian bound, which uses a stronger derivative symmetry.
+
+A balanced constant parameter and an elliptic covering then impose one fixed full harmonic mean while preserving the divergent energy ratios. Hence even conformal balance, the trivial-line HYM equation, and the exact harmonic normalization together do not give
+
+\[
+\int f^p|A|_\omega^2\,dV_\omega
+\leq C(D,p)\int f^p|\partial\omega|_\omega^2\,dV_\omega,
+\qquad p\geq1.
+\]
+
+These metrics remain invariant under an elliptic factor and are excluded as anomaly solutions by the earlier theorem. They refute the proposed auxiliary estimate, not the research proposition; no corrected Aeppli class of an off-shell curvature expression is asserted. The anomaly equation, or an estimate avoiding this coordinate connection energy, must enter essentially. See [fixed harmonic mean counterexample](work/normalized-connection.md).
 
 The negative route requires a genuinely varying torus seed, or an extra branch of the sourced scalar equation on \(K3\times C\). For a nonstandard bundle, the latter reduces to
 
@@ -170,6 +192,8 @@ An extra large-mean branch forces degeneration of this coefficient. The exact lo
 
 The remaining scalar problem is specifically a compact, collapsing, type-changing branch for one fixed geometric source. That source is real analytic, so an exact source-free open patch cannot simply be inserted. Nevertheless a fixed nonzero radial analytic source admits a local forced tube with the same divergent mass. A compact matching retaining that asymptotic would have a core parameter exponentially small in \(1/\alpha'\). These local models and the precise geometric-source restrictions are in [geometric source](work/geometric-source.md).
 
+Two further exact restrictions narrow scalar constructions. On any compact Kähler surface, a fixed-source family \(v_t=b+a/(t+w)\) with \(a>0\) forces \(a,w\) constant, leaving only an additive-constant family. In the flat two-real-coordinate reciprocal model, a nonzero nonnegative periodic limit with an entire complexification cannot have a zero and satisfy the smooth-source equation. Local analytic division and a divisor-residue ODE prove this, excluding both finite Fourier reciprocals and an entire theta-norm candidate. Ordinary real analyticity only supplies a finite extension neighborhood and remains outside that obstruction. The reciprocal contact transform retains a nonlinear source Jacobian and change of type. See [analytic scalar restriction](work/analytic-scalar.md).
+
 The tube matching calculation now isolates two obstacles. In the tangentially invariant sector, angular mode \(m\geq2\) has exact hypergeometric solutions and infinitely many Dirichlet or fixed-Robin resonance parameters, with ratio tending to \(\exp[-2\pi/\sqrt{3m^2-4}]\). But forced matching at a resonance requires a weighted orthogonality condition. More seriously, the full operator has signature \((2,2)\) outside the core and is non-Fredholm in the usual elliptic Sobolev scale, even away from these resonances. A standard elliptic inverse or finite-dimensional reduction therefore does not provide the missing construction. Regular polynomial responses to finite source jets exist at the leading core level. See [tube matching](work/compact-matching.md).
 
 A compact scalar approximate family also shows that smooth source bounds and semipositivity of \(\widehat\kappa\) cannot alone yield a uniform mean bound across sources. Its sources converge smoothly, its mean diverges logarithmically, and its residual for the limiting fixed smooth source is exponentially small in the mean. The limit source is nonanalytic and not an allowed geometric source; no exact fixed-source branch follows. See [compact approximate concentration](work/scalar-global-bound.md).
@@ -178,7 +202,9 @@ The negative route requires a curved-background local expansion for the actual s
 
 For the full proposition, the metric compactness route and fully varying torus seed route remain open. Any further result must retain the same fixed datum along the coupling sequence and use the full anomaly form equation, not only its scalar trace. No global construction or estimate currently bridges these gaps.
 
-The completed six-coordinate rotating search closes the previously proposed numerical enlargement without finding a candidate. Further optimization needs a new mechanism or substantially different family. The exact determinant-divisibility condition can screen finite Fourier proposals first. A surviving unimodular triangular seed must have all three entries nonconstant, with at least one not confined to a fixed real line in \(\mathbb C\); the full real-valued family and its constant-phase variants are excluded. The positive correction and fiber-energy constraint offer a concrete polynomial system for that remaining complex case. On the affirmative side, the unrestricted weighted connection estimate is the precise gap after the diagonal intrinsic result, and the three-coordinate sign calculation rules out only its simplest constant, not every possible estimate.
+The completed six-coordinate rotating search closes the previously proposed numerical enlargement without finding a candidate. Further optimization needs a new mechanism or substantially different family. The determinant-divisibility condition can screen finite Fourier proposals first. A surviving triangular seed must evade the real-valued, constant-entry, constant-modulus, polynomial-dependence, and elliptic character-covariance exclusions. Its asymmetric exposed coefficients still permit a precise rank-one cancellation, so the generic complex chain remains open. The scalar route requires nonlinear dependence on the core parameter and cannot use an entire periodic reciprocal limit in the flat model.
+
+On the affirmative side, the general flat-reference gap now costs only the square root of anisotropy, and intrinsic gaps hold for both the diagonal and real Hessian families. The full-harmonic-mean construction rules out closing the general case by the proposed off-shell connection estimate at any fixed weight \(f^p\), \(p\geq1\). A solution-specific curvature or compactness argument remains possible; the failed estimate cannot be reinstated merely by imposing the harmonic normalization.
 
 ## Resume instruction
 
