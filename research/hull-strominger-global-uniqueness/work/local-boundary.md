@@ -49,7 +49,7 @@ No simple-connectedness or irreducible tangent holonomy assumption enters this c
 
 ## Local topology
 
-The supplied [Wu source](../input/arxiv-2607.15804v1/source/main.tex), Section 4, gives a triangular linearization with diagonal blocks the identity, the Laplacian on coexact real one-forms, and the HYM Laplacian on tracefree Hermitian endomorphisms. A useful mixed-regularity realization of that same argument is recorded here because it makes the compactness requirement precise. The following choice of Banach spaces is derived here; it is not quoted verbatim from the source.
+The supplied [Wu source](../input/arxiv-2607.15804v1/README.md), Section 4, gives a triangular linearization with diagonal blocks the identity, the Laplacian on coexact real one-forms, and the HYM Laplacian on tracefree Hermitian endomorphisms. A useful mixed-regularity realization of that same argument is recorded here because it makes the compactness requirement precise. The following choice of Banach spaces is derived here; it is not quoted verbatim from the source.
 
 Fix \(0<\gamma<1\). Set
 

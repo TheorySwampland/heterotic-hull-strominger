@@ -145,7 +145,7 @@ The resulting \(\omega\) has constant coefficients, so \(R_\omega=0\) and its co
 
 ## More elementary excluded family
 
-If the coefficient matrix of a torus metric factors through one elliptic coordinate, its Chern curvature has form \(M\,dz\wedge d\bar z\), hence \(\operatorname{Tr}R_\omega^2=0\). The anomaly equation then makes \(\omega\) pluriclosed. Conformal balance together with pluriclosedness forces the compact metric to be Kähler, as recalled in the [local reference](../input/arxiv-2607.15804v1/source/main.tex), introduction immediately after equations (1)–(3). Conformal balance makes that Kähler metric Ricci-flat; the fixed class gives \(\omega_0\). The stronger proposition above also excludes metrics depending on two full complex coordinates and having mixed fiber coefficients.
+If the coefficient matrix of a torus metric factors through one elliptic coordinate, its Chern curvature has form \(M\,dz\wedge d\bar z\), hence \(\operatorname{Tr}R_\omega^2=0\). The anomaly equation then makes \(\omega\) pluriclosed. Conformal balance together with pluriclosedness forces the compact metric to be Kähler, as recalled in the [local reference](../input/arxiv-2607.15804v1/README.md), introduction immediately after equations (1)–(3). Conformal balance makes that Kähler metric Ricci-flat; the fixed class gives \(\omega_0\). The stronger proposition above also excludes metrics depending on two full complex coordinates and having mixed fiber coefficients.
 
 ## Remaining direction
 

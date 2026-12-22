@@ -38,7 +38,7 @@ d^2V_{\omega_0}(v,v)=\frac34\int_X f_{\omega_0}a^2\omega_0^3>0
 
 unless \(a=0\). By comparison, for \(v=i\partial\bar\partial\phi\) at that reference, the integrated Kähler identity \(\int(\Delta\phi)^2=\int|i\partial\bar\partial\phi|^2\) gives a strictly negative second variation when \(v\ne0\). Therefore \(V\) has an indefinite Hessian already on the full harmonic slice at the flat point.
 
-The primitive versus trace decomposition of this calculation agrees with the dilaton second variation in [Canonical metrics on holomorphic Courant algebroids, Section 4](../input/arxiv-1803.01873v3/source/main.tex). No comparison between the affine algebroid class in that paper and the normalization in this problem is used here.
+The primitive versus trace decomposition of this calculation agrees with the dilaton second variation in [Canonical metrics on holomorphic Courant algebroids, Section 4](../input/arxiv-1803.01873v3/README.md). No comparison between the affine algebroid class in that paper and the normalization in this problem is used here.
 
 ## Exact Chern transgression
 

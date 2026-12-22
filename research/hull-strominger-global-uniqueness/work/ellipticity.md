@@ -4,7 +4,7 @@ Date: 2026-11-15. Status: principal-symbol calculation, sufficient curvature-sma
 
 ## Scope
 
-The [problem](../input/99-hull-strominger-global-uniqueness.md) requires smooth positive solutions but places no ellipticity restriction on them. The supplied [Collins–Picard–Yau source](../input/arxiv-2211.03784v1/source/main.tex), in its subsection “Ellipticity and regularity,” proves regularity in a region where \(|\alpha'R_\omega|_\omega\) is sufficiently small. That discussion concerns the actual Chern connection determined by \(\omega\), so it applies to the differential operator relevant here. It does not prove that all positive solutions enter this region.
+The [problem](../input/99-hull-strominger-global-uniqueness.md) requires smooth positive solutions but places no ellipticity restriction on them. The supplied [Collins–Picard–Yau source](../input/arxiv-2211.03784v1/README.md), in its subsection “Ellipticity and regularity,” proves regularity in a region where \(|\alpha'R_\omega|_\omega\) is sufficiently small. That discussion concerns the actual Chern connection determined by \(\omega\), so it applies to the differential operator relevant here. It does not prove that all positive solutions enter this region.
 
 The calculation below shows that positivity and even the full equations on a neighborhood do not imply ellipticity. The counterexample to automatic local ellipticity is noncompact and does not contradict the stated global uniqueness proposition.
 
